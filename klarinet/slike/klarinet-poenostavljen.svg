@@ -3,8 +3,8 @@
 
 <svg
    width="25.616337mm"
-   height="92.63665mm"
-   viewBox="-7 -35 28.462596 102.92961"
+   height="91.429832mm"
+   viewBox="-7 -35 28.462596 101.5887"
    version="1.1"
    id="klarinet"
    xml:space="preserve"
@@ -14,16 +14,6 @@
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><defs
      id="defs1" /><g
-     id="deli"
-     transform="translate(-0.38555137,-9.0803583)"><path
-       id="trup_sp"
-       style="display:inline;fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:0.352778;stroke-dasharray:none;stroke-opacity:1"
-       d="m 97.717079,129.25626 h 13.214641 v 53.73451 H 97.717079 Z"
-       transform="translate(-96.985074,-106.15719)" /><path
-       id="trup_zg"
-       style="display:inline;fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:0.352778;stroke-dasharray:none;stroke-opacity:1"
-       d="M 97.717079,81.417143 H 110.93172 V 129.25626 H 97.717079 Z"
-       transform="translate(-96.985074,-106.15719)" /></g><g
      id="tipke"
      transform="translate(-0.46129631,-9.0803583)"><ellipse
        style="display:inline;fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:0.352778;stroke-dasharray:none;stroke-opacity:1"

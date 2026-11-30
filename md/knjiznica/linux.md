@@ -1,6 +1,6 @@
 ---
 title: Linux
-date: 2026-11-18
+date: 2026-11-29
 description: Priročnik za uporabo Linuxa, posebno skozi terminal
 keywords: Linux, terminal, operacijski sistem
 author: Janez Pavel Žebovec
@@ -1079,6 +1079,13 @@ Uporabni vtičniki za "JOHM":
 ### Wireguard
 
 - `sudo wg-quick up ime_okolja` oz. `sudo wg-quick down ime_okolja`
+
+### MSGFMT
+
+Za prevajanje programov
+
+- `msgfmt --check --statistics -o /dev/null messages.po` – izpiše napake v
+  datoteki PO prevoda in statistiko prevoda
 
 ---
 

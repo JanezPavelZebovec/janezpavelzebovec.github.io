@@ -1,6 +1,6 @@
 ---
 title: Janez Pavel Žebovec
-date: 2026-11-26
+date: 2026-11-29
 description: Osebna spletna stran
 keywords: Janez Pavel Žebovec, osebna spletna stran, osebno spletišče
 ---
@@ -120,6 +120,9 @@ Družbena omrežja, kjer sem sicer registriram, a jih ne uporabljam (kaj dosti):
     - [Element Translations](https://translate.element.io/user/JanezPavelZebovec/) –
       začel sem sodelovati pri prevodu [Elementa](https://element.io/), posebej
       dlančniškega orodja
+    - [Open Library
+      (Weblate)](https://translate.archive.org/user/JanezPavelZebovec/) – prevod
+      spletnega mesta [Open Library](https://openlibrary.org/)
 - [Open Library](https://openlibrary.org/people/janezpavelzebovec) – tu sem
   dodal nekaj slovenskih izdaj knjig
 

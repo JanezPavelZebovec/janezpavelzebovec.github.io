@@ -32,7 +32,7 @@ sistema"/>
         </a>
 
         <nav id="pot"><a href="/">dom</a> / <a href="/moj_linux/">moj_linux</a> / <a href="/moj_linux/index/">index</a></nav>
-        <p id="datum">Zadnja sprememba te strani: <time datetime="2026-11-17">2026-11-17</time></p>
+        <p id="datum">Zadnja sprememba te strani: <time datetime="2026-11-29">2026-11-29</time></p>
     </header>
     <nav>
         <ul>
@@ -270,6 +270,13 @@ sistema"/>
             </ul></li>
             <li><a
             href="/moj_linux/home/janezpavel/viri/st/config.h">st/config.h</a></li>
+            <li>surf/
+            <ul>
+            <li><a
+            href="/moj_linux/home/janezpavel/viri/surf/config.h">config.h</a></li>
+            <li><a
+            href="/moj_linux/home/janezpavel/viri/surf/surf.c">surf.c</a></li>
+            </ul></li>
             </ul></li>
             <li><a
             href="/moj_linux/home/janezpavel/.bashrc">.bashrc</a></li>
@@ -1301,6 +1308,11 @@ readpw(dpy, &amp;rr, locks, nscreens, hash);</code></pre>
             href="https://codeberg.org/JanezPavelZebovec/My_Linux_configs">na
             Codebergeu</a>, tu bom namreč pokril le nekatere bolj
             <i>tehnične</i> nastavitve, ne pa tudi slogovnih.)</p>
+            <p>Nastavitve spreminjaš v <b>config.h</b>. Ne spreminjaš
+            config.def.h, ker je ta namenjena <i>patchom</i>; spremembe
+            config.def.h ob ponovni izgradnji z <code>make</code> ne
+            stopijo v veljavo, treba jih je prenesti v
+            <b>config.h</b>.</p>
             <p><b>Uporaba <i>patchev</i></b> (predvsem za Sucklessova
             orodja, oz. orodja nameščena iz vira):</p>
             <ul>
@@ -1311,13 +1323,17 @@ readpw(dpy, &amp;rr, locks, nscreens, hash);</code></pre>
             datoteke orodja spremeni po navodilih iz datoteke
             <i>.diff</i></li>
             <li>Če se kaj ponesreči (javi napako, da ni bilo mogoče
-            uporabiti določenih <i>patchov</i>), praviloma shrani
-            spodletele poskuse v <b>datoteka.c.rej</b>. Nato je treba
-            sprmembe opraviti ročno po navodilih v slednji
-            datoteki.</li>
-            <li><code>cp config.def.h config.h</code></li>
+            uporabiti določenih <i>patchov</i>), shrani spodletele
+            spremembe v <b>datoteka.rej</b>, datoteko pred spreminjanjem
+            pa v <b>datoteka.orig</b>. Nato je treba spremembe opraviti
+            ročno po navodilih v datoteki <b>datoteka.rej</b>.</li>
+            <li>Če nisi ročno spreminjal privzetih nastavitev v
+            <b>config.h</b>, potem to datoteko izbriši, sicer pa
+            spremembe v <b>config.def.h</b> ročno prenesi v
+            <b>config.h</b>.</li>
             <li><code>sudo make clean install</code> – treba je ponovno
-            “izgraditi” orodje in ga spremenjenega namestiti</li>
+            “izgraditi” (datoteke se pretvorijo v binarno izvršljivo
+            datoteko) orodje in ga spremenjenega namestiti</li>
             </ul>
             <p>Uporabni <i>patchi</i>:</p>
             <ul>
@@ -1343,9 +1359,25 @@ readpw(dpy, &amp;rr, locks, nscreens, hash);</code></pre>
             (<b>Shift+ScrollUp</b>/<b>Shift+ScrollDown</b>)</li>
             </ul></li>
             </ul></li>
-            <li><b>SLock</b>: -<a
+            <li><b>SLock</b>:
+            <ul>
+            <li><a
             href="https://tools.suckless.org/slock/patches/message/"><b>Message</b></a>
             – sporočilo na zaklenjenem zaslonu</li>
+            </ul></li>
+            <li><b>Surf</b>:
+            <ul>
+            <li><a
+            href="https://surf.suckless.org/patches/homepage/"><b>Homepage</b></a>
+            – domača stran</li>
+            <li><a
+            href="https://surf.suckless.org/patches/web-search/"><b>Web
+            Search</b></a> – bližnjica za brskanje z vnaprej izbrano
+            brskalniško storitvijo (privzeto DuckDuckGo)</li>
+            <li><a
+            href="https://surf.suckless.org/patches/bookmarking/"><b>Simple
+            Bookmarking</b></a> – zaznamki</li>
+            </ul></li>
             </ul>
             <h4 id="VIM">VIM</h4>
             <ul>

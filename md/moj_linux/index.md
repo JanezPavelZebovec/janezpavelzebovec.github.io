@@ -1,6 +1,6 @@
 ---
 title: Vodič skozi namestitev Linuxa
-date: 2026-11-17
+date: 2026-11-29
 description: Namestitev Linux Debiana, kot ga uporabljam jaz sam
 keywords: Linux, namestitev operacijskega sistema
 author: Janez Pavel Žebovec
@@ -64,6 +64,9 @@ Sicer pa je tu seznam najnovejših datotek, ki so na tem spletišču:
             - [Makefile](/moj_linux/home/janezpavel/viri/slstatus/Makefile)
             - [components/raba.c](/moj_linux/home/janezpavel/viri/slstatus/raba.c)
         - [st/config.h](/moj_linux/home/janezpavel/viri/st/config.h)
+        - surf/
+            - [config.h](/moj_linux/home/janezpavel/viri/surf/config.h)
+            - [surf.c](/moj_linux/home/janezpavel/viri/surf/surf.c)
     - [.bashrc](/moj_linux/home/janezpavel/.bashrc)
     - [.profile](/moj_linux/home/janezpavel/.profile)
     - [.xinitrc](/moj_linux/home/janezpavel/.xinitrc)
@@ -810,14 +813,26 @@ Preverjanje:
 
 (Glej tudi nastavitvene datoteke [na Codebergeu](https://codeberg.org/JanezPavelZebovec/My_Linux_configs), tu bom namreč pokril le nekatere bolj *tehnične* nastavitve, ne pa tudi slogovnih.)
 
+Nastavitve spreminjaš v **config.h**. Ne spreminjaš config.def.h, ker je ta
+namenjena *patchom*; spremembe config.def.h ob ponovni izgradnji z `make` ne
+stopijo v veljavo, treba jih je prenesti v **config.h**.
+
 **Uporaba *patchev*** (predvsem za Sucklessova orodja, oz. orodja nameščena iz vira):
 
 - *patche* za določeno orodje shrani v **~/viri/orodje/patches/**
 - Premakni se v *mapo* orodja
-- `patch -p1 < patches/ime_patcha.diff` – datoteke orodja spremeni po navodilih iz datoteke *.diff*
-- Če se kaj ponesreči (javi napako, da ni bilo mogoče uporabiti določenih *patchov*), praviloma shrani spodletele poskuse v **datoteka.c.rej**. Nato je treba sprmembe opraviti ročno po navodilih v slednji datoteki.
-- `cp config.def.h config.h`
-- `sudo make clean install` – treba je ponovno "izgraditi" orodje in ga spremenjenega namestiti
+- `patch -p1 < patches/ime_patcha.diff` – datoteke orodja spremeni po navodilih
+  iz datoteke *.diff*
+- Če se kaj ponesreči (javi napako, da ni bilo mogoče uporabiti določenih
+  *patchov*), shrani spodletele spremembe v **datoteka.rej**, datoteko pred
+  spreminjanjem pa v **datoteka.orig**. Nato je treba spremembe opraviti ročno
+  po navodilih v datoteki **datoteka.rej**.
+- Če nisi ročno spreminjal privzetih nastavitev v **config.h**, potem to
+  datoteko izbriši, sicer pa spremembe v **config.def.h** ročno prenesi v
+  **config.h**.
+- `sudo make clean install` – treba je ponovno "izgraditi" (datoteke se
+  pretvorijo v binarno izvršljivo datoteko) orodje in ga
+  spremenjenega namestiti
 
 Uporabni *patchi*:
 
@@ -828,7 +843,14 @@ Uporabni *patchi*:
         - [st-scrollback-reflow-0.9.1.diff](https://st.suckless.org/patches/scrollback/st-scrollback-reflow-0.9.2.diff) – za pričakovano obnašanje ob spreminjanju okna terminala: preširoke vrstice se prelomijo v novo vrstico, se ne odrežejo
         - [st-scrollback-mouse-0.9.2.diff](https://st.suckless.org/patches/scrollback/st-scrollback-mouse-0.9.2.diff) – drsenje po vsebini z koleščkom miške (**Shift+ScrollUp**/**Shift+ScrollDown**)
 - **SLock**:
-    -[**Message**](https://tools.suckless.org/slock/patches/message/) – sporočilo na zaklenjenem zaslonu
+    - [**Message**](https://tools.suckless.org/slock/patches/message/) – sporočilo na zaklenjenem zaslonu
+- **Surf**:
+    - [**Homepage**](https://surf.suckless.org/patches/homepage/) – domača stran
+    - [**Web Search**](https://surf.suckless.org/patches/web-search/) –
+      bližnjica za brskanje z vnaprej izbrano brskalniško storitvijo (privzeto
+      DuckDuckGo)
+    - [**Simple Bookmarking**](https://surf.suckless.org/patches/bookmarking/) –
+      zaznamki
 
 #### VIM
 

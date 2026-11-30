@@ -9,14 +9,18 @@ SVGNS = "http://www.w3.org/2000/svg"
 BARVE = {
     "N": "#00ff00",
     "V": "#ff0000",
-    "I": "#00007d",
+    "I": "#b2b2b2",
 }
 PRIVZETA_BARVA = "#007dff"
+
+HTML = True # ali naj ustvari seznam prijemov v preprostem HTML
+
+# ===========================================
 
 with open("prijemi.csv", "r", newline="", encoding="UTF-8") as PRIJEMI:
     prijemi = list(csv.reader(PRIJEMI))[1:]
 
-kl_drevo = etree.parse("klarinet.svg")
+kl_drevo = etree.parse("slike/klarinet-poenostavljen.svg")
 
 #os.makedirs("slike_prijemov", exist_ok=True)
 mapa = Path("slike_prijemov")
@@ -34,8 +38,9 @@ def primi(gradnik, barva):
 
 ime_prej = ""
 
-seznam = open(f"seznam_prijemov.html", "a", encoding="UTF-8")
-seznam.truncate(0)
+if HTML:
+    seznam = open(f"seznam_prijemov.html", "a", encoding="UTF-8")
+    seznam.truncate(0)
     
 prvi = True
 for v in prijemi:
@@ -45,23 +50,24 @@ for v in prijemi:
     tipke = v[1].split("-")
 
     if not tipke:
-        print(f"Opozorilo: prijem za {ime} ni vpisan. Preskočeno.")
+        print(f"Opozorilo: prijem za {ime} ni vpisan. Preskočen.")
         continue
 
     ime_stand = ime.replace(" ", "_").replace("/", "-")
 
-    if ime == ime_prej:
-        stevec_ime += 1
-    elif ime != ime_prej:
-        stevec_ime = 0
-        if not prvi:
-            seznam.write("\t</div>\n")
-            seznam.write(f"\t<figcaption>{ime_prej}</figcaption>\n")
-            seznam.write("</figure>\n")
-        prvi = False
-        seznam.write(f"<figure id='{ime_stand}'>\n")
-        seznam.write(f"\t<div class='slike'>\n")
-    ime_prej = ime
+    if HTML:
+        if ime == ime_prej:
+            stevec_ime += 1
+        elif ime != ime_prej:
+            stevec_ime = 0
+            if not prvi:
+                seznam.write("\t</div>\n")
+                seznam.write(f"\t<figcaption>{ime_prej}</figcaption>\n")
+                seznam.write("</figure>\n")
+            prvi = False
+            seznam.write(f"<figure id='{ime_stand}'>\n")
+            seznam.write(f"\t<div class='slike'>\n")
+        ime_prej = ime
 
     kl2_drevo = copy.deepcopy(kl_drevo) # ustvarimo dvojnik klarineta
     kl2_koren = kl2_drevo.getroot()
@@ -80,12 +86,14 @@ for v in prijemi:
 
     ime_datoteke = "slike_prijemov/" + ime_stand + "-" + str(stevec_ime) + ".svg"
 
-    seznam.write(f"\t\t<img src='{ime_datoteke}' alt='{ime} - {stevec_ime}' />\n")
+    if HTML:
+        seznam.write(f"\t\t<img src='{ime_datoteke}' alt='{ime} - {stevec_ime}' />\n")
 
     kl2_drevo.write(ime_datoteke, xml_declaration=True, encoding="UTF-8")
 
-seznam.write("\t</div>\n")
-seznam.write(f"\t<figcaption>{ime_prej}</figcaption>\n")
-seznam.write("</figure>\n")
+if HTML:
+    seznam.write("\t</div>\n")
+    seznam.write(f"\t<figcaption>{ime_prej}</figcaption>\n")
+    seznam.write("</figure>\n")
 
-seznam.close()
+    seznam.close()

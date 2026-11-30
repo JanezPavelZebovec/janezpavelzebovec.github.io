@@ -42,7 +42,7 @@ header {
 footer {
     text-align: center;
     padding: 1em;
-    margin-bottom: 100vh;
+    margin-bottom: calc(100vh - 5em);
 }
 header nav {
     display: flex;

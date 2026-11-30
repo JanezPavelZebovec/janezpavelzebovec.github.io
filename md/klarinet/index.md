@@ -1,6 +1,6 @@
 ---
 title: Klarinet
-date: 2026-11-26
+date: 2026-11-30
 description:
 keywords: klarinet
 ---
@@ -23,6 +23,25 @@ Klarinet je sestavljen iz štirih večjih delov (označeni črno):
 <img src="slike/klarinet_Selmer.png" alt="Klarinet Selmer" style="min-height: 90vh"/>
 <img src="slike/klarinet.svg" alt="Mehanizem klarineta" style="min-height: 90vh"/>
 </div>
+
+## Uglasitev
+
+Običajno je klarinet uglašen v B:
+
+| klarinet | "pravo" |
+| --- | --- |
+| C	| Ais/B |
+| Cis/Des | H |
+| D | C |
+| Dis/Es | Cis/Des |
+| E | D |
+| F | Dis/Es |
+| Fis/Ges |	E |
+| G | F |
+| Gis/As | Fis/Ges |
+| A | G |
+| Ais/B | Gis/As |
+| H | A |
 
 ## Prepihovanje
 
@@ -51,8 +70,22 @@ Klarinet je sestavljen iz štirih večjih delov (označeni črno):
 
 ## Prijemi
 
+Osnovni Boehmov *sistem* (torej večina klarinetov) nima tipk 25 in 26 (glej [*shemo* z
+oznakami](#klarinet-oznake)).
+
+</div>
 <link rel="stylesheet" href="/styles-klarinet.css"/>
 <div id="prijemi" data-insert="klarinet/seznam_prijemov.html">
+<div class="content">
+
+---
+
+Sličice prijemov so ustvarjene s programčkom [Prijemalec](prijemalec.py),
+[seznamom prijemov v CSV](prijemi.csv) in [poenostavljeno sliko klarineta](slike/klarinet-poenostavljen.svg).
+
+Za zapis prijemov je uporabljeno moje oštevilčenje tipk (in lukenj):
+
+<img src="slike/klarinet-z_oznakami.svg" alt="Klarinet z oznakami tipk in lukenj" id="klarinet-oznake" style="min-height: 90vh"/>
 
 ---
 
@@ -60,3 +93,7 @@ Klarinet je sestavljen iz štirih večjih delov (označeni črno):
 
 - [Hyper Physics – The Clarinet](http://hyperphysics.phy-astr.gsu.edu/hbase/Music/clarinet.html)
 - [Wikipedia – Boehm system (clarinet)](https://en.wikipedia.org/wiki/Boehm_system_%28clarinet%29)
+
+Nekateri viri za prijeme:
+
+- [Joshua Gardner: Boehm Clarinet Fingering Chart](https://paradisewinds.org/wp-content/uploads/2017/12/Gardner_Boehm-Fingering-Chart_v1.1.pdf) (PDF)

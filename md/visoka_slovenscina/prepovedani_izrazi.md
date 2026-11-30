@@ -1,6 +1,6 @@
 ---
 title: Prepovedane besede v visoki slovenščini
-date: 2026-11-18
+date: 2026-11-29
 description: Prepovedane besede, prevzete besede, v visoki slovenščini
 keywords: slovenščina, visoka slovenščina, potujčenje
 author: Janez Pavel Žebovec
@@ -44,9 +44,11 @@ večinsko) poznanimi izrazi.
 - *konkaven* > vbočen, vbokel
 - *konkurent* > tekmec
 - *konstanta* (nasploh in npr. matematična, fizikalna) > stalnica
+- *kontekst* > ozadje; okvir; okoliščine
 - *konveksen* > izbočen, izbokel
 - *labirint* > blodnjak
 - *longitudinalno* > vzdolžno
+- *masturbirati*; *masturbacija*, *masturbiranje* > (se) spolno samozadoljevati; spolno samozadovoljevanje
 - *migracija* > selitev
 - *monitor* > (računalniški) zaslon
 - *mortaliteta* > smrtnost

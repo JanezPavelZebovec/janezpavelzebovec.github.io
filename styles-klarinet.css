@@ -4,6 +4,8 @@
     display: flex;
     flex-directioN: row;
     flex-wrap: wrap;
+    padding-left: 1em;
+    padding-right: 1em;
 }
 
 #prijemi figure {
@@ -20,7 +22,7 @@
 }
 
 #prijemi figure img {
-    width: 2em;
+    width: 2.2em;
 }
 
 #prijemi figure figcaption {

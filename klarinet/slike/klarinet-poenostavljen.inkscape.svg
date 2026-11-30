@@ -9,7 +9,7 @@
    id="klarinet"
    xml:space="preserve"
    inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
-   sodipodi:docname="klarinet_prijemi_2026.svg"
+   sodipodi:docname="klarinet-poenostavljen.inkscape.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -27,9 +27,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:zoom="1.2247108"
-     inkscape:cx="55.115052"
-     inkscape:cy="123.29441"
-     inkscape:window-width="1150"
+     inkscape:cx="55.931572"
+     inkscape:cy="110.2301"
+     inkscape:window-width="1918"
      inkscape:window-height="1059"
      inkscape:window-x="0"
      inkscape:window-y="19"
@@ -53,7 +53,8 @@
      id="defs1" /><g
      id="deli"
      inkscape:label="deli"
-     transform="translate(-0.38555137,-9.0803583)"><path
+     transform="translate(-0.38555137,-9.0803583)"
+     style="display:inline"><path
        id="trup_sp"
        style="display:inline;fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:0.352778;stroke-dasharray:none;stroke-opacity:1"
        d="m 97.717079,129.25626 h 13.214641 v 53.73451 H 97.717079 Z"
@@ -256,7 +257,10 @@
        cy="-22.205849"
        rx="1.9484203"
        ry="3.5374041"
-       inkscape:label="T1" /></g><metadata
+       inkscape:label="T1"
+       inkscape:export-filename="klarinet-poenostavljen-brez_delov.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" /></g><metadata
      id="metadata12"><rdf:RDF><cc:Work
          rdf:about=""><dc:creator><cc:Agent><dc:title>Janez Pavel Žebovec</dc:title></cc:Agent></dc:creator><dc:date>2026-11-22</dc:date><cc:license
            rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" /></cc:Work><cc:License

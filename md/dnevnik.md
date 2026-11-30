@@ -1,6 +1,6 @@
 ---
 title: Dnevnik
-date: 2026-10-10
+date: 2026-11-30
 description: Tu beležim svoj napredek pri projektih in nekatere druge stvari
 ---
 
@@ -53,3 +53,5 @@ Glej tudi dnevniške zapise
 - 2026-09-03: začel z delom na spletni strani za statistiko uvoza GURS-ovih
   podatkov (naslovi, zgradbe) v [OpenStreetMap](https://www.openstreetmap.org/)
 - 2026-10-10: dodal angleški prevod domače strani mojega spletišča
+- 2026-11-24: dodan seznam prijemov na stran [Klarinet](https://janezpavelzebovec.net/klarinet/)
+- 2026-11-30: končal prevod spletišča [Open Library](https://openlibrary.org/)
