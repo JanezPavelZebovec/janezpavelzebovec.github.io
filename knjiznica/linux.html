@@ -32,7 +32,7 @@ sistem"/>
         </a>
 
         <nav id="pot"><a href="/">dom</a> / <a href="/knjiznica/">knjiznica</a> / <a href="/knjiznica/linux/">linux</a></nav>
-        <p id="datum">Zadnja sprememba te strani: <time datetime="2026-11-29">2026-11-29</time></p>
+        <p id="datum">Zadnja sprememba te strani: <time datetime="2026-12-01">2026-12-01</time></p>
     </header>
     <nav>
         <ul>
@@ -839,7 +839,12 @@ sistem"/>
             <li><code>git merge ime_veje</code> – združi vejo v
             trenutnoGIT-om (izbirno)</li>
             <li><code>pass insert pot/do/ime_gesla</code> – dodaj geslo
-            na določeno mesto v hierarhiji gesel</li>
+            na določeno mesto v hierarhiji gesel
+            <ul>
+            <li><code>pass insert -m pot/do/ime_gesla</code> – dodaj
+            geslo in druge vrednosti (npr. up. ime, URL);
+            <code>-m</code> = <code>--multiline</code></li>
+            </ul></li>
             <li><code>pass show pot/do/ime_gesla</code> – izpiše
             shranjeno geslo
             <ul>
@@ -850,6 +855,15 @@ sistem"/>
             <li><code>pass edit pot/do/ime_gesla</code> – urejanje
             gesla</li>
             </ul>
+            <p>Če želiš uporabljati <a
+            href="https://tools.suckless.org/dmenu/">DMenu</a> za
+            pridobivanje gesel iz shrambe, kopiraj prrogramček, nameščen
+            že skupaj s Passom, na svoj <i>PATH</i>:</p>
+            <ul>
+            <li><code>sudo cp /usr/share/doc/pass/examples/dmenu/passmenu ~/.local/bin/passmenu</code></li>
+            </ul>
+            <p>Passmenu izbrano geslo za 30 sekund <i>kopira</i> v
+            odložišče.</p>
             <h3 id="Aerc">Aerc</h3>
             <p><a href="https://aerc-mail.org/">Aerc</a> je preprost
             poštni odjemalec</p>
@@ -1744,6 +1758,13 @@ sistem"/>
             <li><a href="https://www.youtube.com/watch?v=6MaTMuFVGck">YT
             – Mashed – COMPLETE Beginners guide to Suckless (Dwm, Dmenu,
             ST)</a></li>
+            <li><a
+            href="https://wiki.debian.org/action/show/Subkeys">Debian –
+            Subkeys</a> – podključi GPG v OpenPGP</li>
+            <li><a
+            href="https://www.redhat.com/en/blog/management-password-store">Red
+            Hat – How to manage Linux passwords with the pass
+            command</a> – upravljanje z gesli s programom Pass</li>
             </ul>
             <p>Drugo, povezano z Linuxom:</p>
             <ul>

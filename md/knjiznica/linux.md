@@ -1,6 +1,6 @@
 ---
 title: Linux
-date: 2026-11-29
+date: 2026-12-01
 description: Priročnik za uporabo Linuxa, posebno skozi terminal
 keywords: Linux, terminal, operacijski sistem
 author: Janez Pavel Žebovec
@@ -461,10 +461,20 @@ Povezava SSH z oddaljenim strežnikom:
 - `git merge ime_veje` – združi vejo v trenutnoGIT-om (izbirno)
 - `pass insert pot/do/ime_gesla` – dodaj geslo na določeno mesto v hierarhiji
   gesel
+    - `pass insert -m pot/do/ime_gesla` – dodaj geslo in druge vrednosti (npr. up.
+      ime, URL); `-m` = `--multiline`
 - `pass show pot/do/ime_gesla` – izpiše shranjeno geslo
     - `pass show -c pot/do/ime_gesla` – kopira shranjeno geslo v odložišče, kjer
       se po 45 sekundah samodejno izbriše
 - `pass edit pot/do/ime_gesla` – urejanje gesla
+
+Če želiš uporabljati [DMenu](https://tools.suckless.org/dmenu/) za pridobivanje
+gesel iz shrambe, kopiraj prrogramček, nameščen že skupaj s Passom, na svoj
+*PATH*:
+
+- `sudo cp /usr/share/doc/pass/examples/dmenu/passmenu ~/.local/bin/passmenu`
+
+Passmenu izbrano geslo za 30 sekund *kopira* v odložišče.
 
 ### Aerc
 
@@ -1103,6 +1113,10 @@ Za prevajanje programov
   OpenHistoricalMap/JOSM](https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/JOSM)
 - [YT – Mashed – COMPLETE Beginners guide to Suckless (Dwm, Dmenu,
   ST)](https://www.youtube.com/watch?v=6MaTMuFVGck)
+- [Debian – Subkeys](https://wiki.debian.org/action/show/Subkeys) – podključi
+  GPG v OpenPGP
+- [Red Hat – How to manage Linux passwords with the pass command](https://www.redhat.com/en/blog/management-password-store) –
+  upravljanje z gesli s programom Pass
 
 Drugo, povezano z Linuxom:
 
