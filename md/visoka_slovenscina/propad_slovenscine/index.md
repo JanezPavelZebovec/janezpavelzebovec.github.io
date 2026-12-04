@@ -1,6 +1,6 @@
 ---
 title: Propad slovenščine
-date: 2026-10-21
+date: 2026-12-03
 description: Primeri propada slovenščine
 keywords: slovenščina
 author: Janez Pavel Žebovec
@@ -8,15 +8,15 @@ author: Janez Pavel Žebovec
 
 # Propad slovenščine
 
-![Jazjaz (Linux Slovenije na Matrixu)](slike/jazjaz.png)
+![Jazjaz (Linux Slovenije na Matrixu)](jazjaz.png)
 
-![For free kava](slike/ponudba_za_sluzbo-FMF-kava.png)
+![For free kava](ponudba_za_sluzbo-FMF-kava.png)
 
-![Dober Work / Life balance](slike/ponudba_za_sluzbo-FMF-balance.png)
+![Dober Work / Life balance](ponudba_za_sluzbo-FMF-balance.png)
 
 [P.K. Hair nežnovanje las in telesa](https://www.facebook.com/P.K.Hair.Neznovanjelas/)
 
-![gre naprej (carry on)](slike/sestevanje.png)
+![gre naprej (carry on)](sestevanje.png)
 
 **Znak v bližini cerkvice sv. Tomaža v Sv. Tomažu pri Škofji Loki v angleščini** (2026-03-08, [46.184575, 14.244740](https://www.openstreetmap.org/node/13928613396):
 
@@ -24,10 +24,10 @@ author: Janez Pavel Žebovec
 > Private land  
 > Thank you  
 
-![Znak pri cerkvi sv. Tomaža pri škofji Loki](slike/znak_sv_tomaz_skofja_loka-2026-03-08.jpg)
+![Znak pri cerkvi sv. Tomaža pri škofji Loki](znak_sv_tomaz_skofja_loka-2026-03-08.jpg)
 
 
-![Programerski klub UL FMF, pogovor v angleščini](slike/programerski_klub_FMF-zamegljeno.png)
+![Programerski klub UL FMF, pogovor v angleščini](programerski_klub_FMF-zamegljeno.png)
 
 > prožen delovni čas
 
@@ -35,7 +35,7 @@ author: Janez Pavel Žebovec
 
 > ...zemljevidi, ki jim strokovno rečemo karte ...
 
-![Nikalni rodilnik v sporočilu Študentskega servisa: „*Kaj NE BO na voljo?*“ (2026-05-05)](slike/studentski_servis-2026-05-05.png)
+![Nikalni rodilnik v sporočilu Študentskega servisa: „*Kaj NE BO na voljo?*“ (2026-05-05)](studentski_servis-2026-05-05.png)
 
 **Razprave FMF, 1. letnik (2026-06-06)**:
 
@@ -62,6 +62,9 @@ author: Janez Pavel Žebovec
 
 > od kje pa naj bi prišle? poleg tega tako ali tako veliko tujih besed vseeno prevedejo/poslovenijo tako da res ne vidim problema [E]
 
-![Coming soon / Pride kmalu (avtor: SK, 2026-06-06)](slike/pride_kmalu-zajbron.png)
+![Coming soon / Pride kmalu (avtor: SK, 2026-06-06)](pride_kmalu-zajbron.png)
 
-![(T2: Življenje je najs / ekstra najs / ful najs](slike/zivljenje_je_najs-t2.jpg)
+![(T2: Življenje je najs / ekstra najs / ful najs](zivljenje_je_najs-t2.jpg)
+
+Pogovor dveh žensk na avtobusu v mešanici angleščine in slovenščine:
+<audio controls><source src="pogovor_v_slo_ang_na_busu.m4a" type="audiom4a"></audio>

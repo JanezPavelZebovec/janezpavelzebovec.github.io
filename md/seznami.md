@@ -73,6 +73,12 @@ Moja *priporočila* (precej nepopolna)
     - [The 10,000-year clock](https://longnow.org/clock/) – mehanska ura, ki naj bi z zelo malo vzdrževanja in občasnim navitjem delala 10 tisoč let
         - [načrti za uro](https://static.longnow.org/media/ClockPlans01.pdf)
 
+### Politična gibanja
+
+- [Društvo Nova smer](https://novasmer.com/)
+- [Save Europe Act](https://www.save-europe-act.com/) – predvsem proti
+  množičnemu priseljevanju, vračanju nezakonitih priseljencev
+
 ### Zanimiva, dobra podjetja
 
 - [BOOX](https://euroshop.boox.com/)
@@ -333,6 +339,7 @@ Podatke OSM združujejo z API-ji o položajih avtobusov in podobno.
   seznam, arhiv
 - [Jaka Černetič: IJPP Tracker](https://tracker.cernetic.cc/) – avtobusi in
   vlaki v omrežju Integriranega javnega potniškega prometa (IJPP)
+- [Kajros](https://kajros.app/)
 - [Točen.si](https://tocen.si/#/) – točni časi prihodov avtobusov z njihovimi
   trenutnimi položaji
 - [Zamudil.si](https://zamudil.si/) – zamude vlakov Slovenskih železnic

@@ -1,6 +1,6 @@
 ---
 title: Umovanje
-date: 2026-11-22
+date: 2026-12-03
 description:
 keywords: razmišljanje
 ---
@@ -135,6 +135,24 @@ volji, če bi tako hoteli. Brez vesti bi bila svobodna volja precej nesmiselna.
 > I'm very proud that people can urinate against a church.
 >
 <cite>Bruseljski mestni svetnik Frederik Ceulemans</cite>
+
+## Ločitev cerkve in države
+
+> Država in verske skupnosti so ločene.
+>
+<cite>7. člen Ustave Republike Slovenije</cite>
+
+Številni levičarji povsem narobe razumejo ločitev cerkve in države. Mislijo, da
+to pomeni, da se Cerkev ne sme pojavljati v javnosti, se dotikati političnih
+vprašanj, nagovarjati ljudi (celo svojih vernikov) pred volitvami, ne sme
+sodelovati z državnimi organi, predstavniki države se ne smejo srečevati s
+predstavniki Cerkve, da ljudje svojih političnih prepričanj ne smejo
+utemeljevati tudi v verskih prepričanjih, ...
+
+Kar ta ločitev zares pomeni, je, da Cerkev ne sme biti del oblasti, državni
+organ. Država ne sme sprejemati zakonov zgolj na verski osnovi. Še vedno pa
+velja verska svoboda in svoboda izražanja. Pravzaprav tudi ta ločitev
+zagotavlja versko svobodo za vse vernike, ki niso del Cerkve.
 
 ## Leva gibanja
 

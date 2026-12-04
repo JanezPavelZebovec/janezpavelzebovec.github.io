@@ -337,7 +337,7 @@ Te skovanke so (še) precej okorne in potrebne dodatnega premisleka ali druge za
 Predlogi so dobrodošli na [osebno@janezpavelzebovec.net](mailto:osebno@janezpavelzebovec.net) ;)
 
 Poleg [Prepovedanih izrazov](/visoka_slovenscina/prepovedani_izrazi) glej tudi
-[Propad slovenščine](/visoka_slovenscina/propad_slovenscine) za primere propada,
+[Propad slovenščine](/visoka_slovenscina/propad_slovenscine/) za primere propada,
 ter [Slovar slovenske angleščine](/visoka_slovenscina/ssa) in [Slovar slovenske
 nemščine](/visoka_slovenscina/ssn).
 

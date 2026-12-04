@@ -1,6 +1,6 @@
 ---
 title: Računstvo
-date: 2026-11-26
+date: 2026-12-44
 description: računska teorija, enačbe
 keywords: računstvo, matematika, algebra, logika
 author: Janez Pavel Žebovec
@@ -381,10 +381,23 @@ $$ \lim_{x \to 0} \sqrt[n]{a_n} = \lim_{x \to 0} \frac {a_{n+1}}{a_n} $$
 
 ### *Aritmetično* zaporedje
 
-Splošni člen: $$ a_n = (n - 1)d $$
-Vsota zaporedja: $$ S_n = \frac{n}{2} (a_1 + a_n) = \frac{n}{2} ( 2a_1 + a_n) $$
+Razlika $d$ med členi je stalna:
+$$ a_{n+1} = a_n + d $$
+
+Neznan člen med dvema znanima členoma lahko torej izračunamo z njunim
+povprečenjem (od koder vrsti zaporedja tudi ime):
+$$ a_n = \frac{a_{n-1} + a_{n+1}}{2} $$
+
+Splošni člen:
+$$ a_n = (n - 1)d $$
+Vsota zaporedja:
+$$ S_n = \frac{n}{2} (a_1 + a_n) = \frac{n}{2} ( 2a_1 + a_n) $$
 
 ### *Geometrijsko* zaporedje
+
+Količnik med členi je stalen. Vsak člen je $k$-krat večji od
+svojega predhodnika.
+$$ a_{n+1} = k a_n; \quad \frac{a_{n+1}}{a_n} = k $$
 
 Splošni člen: $$ a_n = a_1 k^{n-1} $$
 Vsota zaporedja: $$ S_n = a_1 \frac {k^n -1}{k - 1} $$
@@ -395,33 +408,47 @@ $$ S_n = n a_1 $$
 #### Neskončna *geometrijska* vrsta
 
 - $|k| < 1$ - *konvergentno* zaporedje, vsota neskončnega zaporedja je končna;
-
-- $|k| \ge 1$ - *divergentno* zaporedje, vsota neskončnega zaporedja je neskončna
+- $|k| \ge 1$ - *divergentno* zaporedje, vsota neskončnega zaporedja je
+  neskončna
 
 ### Številske vrste
 
-Da vrsta *konvergira*, morajo njeni členi *konvergirati* proti 0.
+Da vrsta *konvergira*, morajo njeni členi *konvergirati* proti nekemu določenemu
+številu. Vrsta *divergira*, če "*konvergira*" proti $-\infty$ ali $+\infty$, oz.
+narašča/pada v neskončnost.
 
-$$ |k| < 1; \lim_{n \to \infty} S_n = \sum_{i=1}^{\infty} a_1 k^{i-1} = \frac{a_1}{1-k} $$
-$$ a + ak + ak^2 + ak^3 + ... = \frac{a}{a-k}; \lvert k \rvert < 1 $$
+<div class="zgled">
+Primeri *konvergentnih* vrst:
+$$ \sum_{n=1}^{\infty} \frac{1}{n^r}; \quad r > 1 $$
+$$ \sum_{n=1}^{\infty} \left( 1 + \frac{1}{n} \right) ^n = \mathrm{e} $$
+$$ \sum_{n=1}^{\infty} \frac{1}{2^n} = 1 $$
+$$ \lim_{n \to \infty} S_n = \sum_{i=1}^{\infty} a_1 k^{i-1} = \frac{a_1}{1-k}; \quad |k| < 1 $$
+$$ \sum_{n=0}^{\infty} a k^n = a + ak + ak^2 + ak^3 + ... = \frac{a}{a-k}; \quad \lvert k \rvert < 1 $$
+
+Primeri *divergentnih* vrst:
+$$ \sum_{n=1}^{\infty} \frac{1}{n^r}; \quad r \leq 1 $$
 $$ \sum_{n=1}^{\infty} \frac{1}{n} = \infty $$
-$\sum_{n=1}^{\infty} \frac{1}{n^r}$ za $r > 1$ *konvergira*
+$$ \sum_{n=1}^{\infty} (-1)^n $$
+</div>
 
 #### Pogoji za *konvergenco* / *divergenco*
 
 Za vrsto z ne nujno *pozitivnimi* členi velja:
 
 - vrsta *konvergira absolutno*, če *konvergira* $\sum \lvert a_n \rvert$
-- vrsta *konvergira* pogojno, če *konvergira*, a ne *absolutno*
+- vrsta *konvergira* pogojno, če *konvergira*, a ne *absolutno*, torej je
+  *konvergenca* odvisna od *pozitivnosti* in *negativnosti* členov, torej tudi
+  od vrstnega reda členov – s premeščanjem členov lahko vrsta *konvergira* v
+  (skoraj?) poljubno število
     - Primer: *alternirajoča* vrsta:
-        - Leibnizev pogoj: če *absolutne* vrednosti členov padajo proti nič, je vrsta *konvergenta*
+        - **Leibnizev pogoj**: če *absolutne* vrednosti členov padajo proti nič, je vrsta *konvergenta*
 
 ##### Primerjalni pogoj
 
-$\sum a_n$ in $\sum b_n$ sta vrsti s *pozitivnimi členi* in velja $a_n \leq b_n$. Potem za vse $n$ od nekod dalje velja:
+$\sum a_n$ in $\sum b_n$ sta vrsti s *pozitivnimi členi* in velja $a_n \leq b_n$, potem za vse $n$ od nekod dalje velja:
 
-- če je $\sum b_n$ *kovergentna*, potem je tudi $\sum a_n$ *kovergentna*
-- če je $\sum b_n$ *divergentna*, potem je tudi $\sum a_n$ *divergentna* 
+- če $\sum b_n$ *konvergira*, potem tudi $\sum a_n$ *konvergira*
+- če $\sum a_n$ *divergira*, potem tudi $\sum b_n$ *divergira* 
 
 ##### Količniški pogoj
 
@@ -441,7 +468,7 @@ $\sum a_n$ je vrsta s *pozitivnimi* členi, obstaja $C = \lim_{n \to \infty} \sq
 
 ##### Raabejev pogoj
 
-Ta pogoj je lahko uporaben, če data količniški in korenski 1.
+Ta pogoj je lahko uporaben, če dasta količniški in korenski 1.
 
 $\sum a_n$ je vrsta s pozitivnimi členi in obstaja
 
@@ -631,7 +658,12 @@ Limita in druge funkcije:
 $$ \lim_{n \to \infty} f(a_n) = f \left( \lim_{n \to \infty} (a_n) \right) $$
 $$ \lim_{n \to \infty} f(a_n^{b_n}) = \mathrm{e}^{\lim_{n \to \infty} (a_n - 1) b_n} $$
 
-**L'Hospitalovo pravilo**: Naj bosta funkciji $f$ in $g$ odvedljivi na neki okolici točke $x_0$ (ne nujno v $x_0$) in naj gresta obe hkrati proti 0 ali pa obe hkrati proti $\pm \infty$ pri $x \to x_0$. Če obstaja limita $\lim_{x \to x_0} \frac{f'(x)}{g'(x)}$, obstaja tudi njen enaka limita $\lim_{x \to 0} \frac{f(x)}{g(x)}$.
+**L'Hospitalovo pravilo**: Naj bosta funkciji $f$ in $g$ odvedljivi na neki
+okolici točke $x_0$ (ne nujno v $x_0$) in naj gresta obe hkrati proti 0 ali pa
+obe hkrati proti $\pm \infty$ pri $x \to x_0$. Če obstaja limita
+$$ \lim_{x \to x_0} \frac{f'(x)}{g'(x)} $$
+obstaja tudi njen enaka limita
+$$ \lim_{x \to 0} \frac{f(x)}{g(x)} $$.
 
 Osnovne limite:
 
@@ -657,6 +689,9 @@ $$ f'(x) = \lim_{h \to 0} \frac {f(x + h) - f(x)}{h} $$
 
 $$ \frac{f(b) - f(a)}{b - a} = f'(c) $$
 
+Odvod ulomka dveh *funkcij*:
+$$ \left( \frac{f(x)}{g(x)} \right)' = \frac{f'(x) g(x) - f(x) g'(x)}{g^2(x)} $$
+
 Integral je obratna funkcija odvoda.
 
 V spodnji preglednici so neosnovni (oz. *bolj* neosnovni) integrali sivo obarvani.
@@ -665,16 +700,17 @@ V spodnji preglednici so neosnovni (oz. *bolj* neosnovni) integrali sivo obarvan
 | --- | --- | --- |
 | $$ a $$ | $$ 0 $$ | $$ ax + C $$ |
 | $$ \textcolor{grey} {1} $$ | $$ \textcolor{grey} {0} $$ | $$ \textcolor{grey} {x + C} $$ |
-| $$ a x $$ | $$ a $$ | $$ \textcolor{grey} {a \frac {x^2}{2}+C} $$ |
-| $$ \textcolor{grey} {x} $$ | $$ \textcolor{grey} {1} $$ | $$ \textcolor{grey} {\frac {x^2}{2}+C} $$|
-| $$ x^r $$ | $$ rx^{r-1} $$ | $$ \frac {x^{r+1}}{r+1} + C $$ |
-| $$ x^x $$ | $$ x^x (ln x + 1) $$ | |
-| $$ x^{-1} $$ | $$ \textcolor{grey} {-x^{-2}} $$ | $$ \ln |x| + C $$ |
-| $$ a^x $$ | $$ a^x \ln a = \frac {a^x}{log_a \mathrm{e}} $$ | $$ \frac {a^x}{lna} + C $$ |
-| $$ \textcolor{grey} {e^x} $$ | $$ \textcolor{grey} {\mathrm{e}^x} $$ | $$ \textcolor{grey} {\mathrm{e}^x + C} $$ |
-| $$ \mathrm{e}^{a x} $$ | $$ a e^{a x} $$ | $$ \frac {\mathrm{e}^{a x}}{a} + C $$ |
-| $$ \log_a x $$ | $$ \frac {1}{x \ln a} = \frac {\log_a \mathrm{e}}{x} $$ | |
-| $$ \textcolor{grey} {ln x} $$ | $$ \textcolor{grey} {\frac {1}{x}} $$ | |
+| $$ a x^r $$ | $$ a r x^{r-1} $$ | $$ a \frac{x^{r+1}}{r+1} + C $$ |
+| $$ \textcolor{grey}{a x} $$ | $$ \textcolor{grey}{a} $$ | $$ \textcolor{grey}{a \frac {x^2}{2}+C} $$ |
+| $$ \textcolor{grey}{x} $$ | $$ \textcolor{grey}{1} $$ | $$ \textcolor{grey}{\frac {x^2}{2}+C} $$|
+| $$ \textcolor{grey}{x^r} $$ | $$ \textcolor{grey}{rx^{r-1}} $$ | $$ \textcolor{grey}{\frac {x^{r+1}}{r+1} + C} $$ |
+| $$ x^x $$ | $$ x^x (\ln x + 1) $$ | |
+| $$ \frac{1}{x} $$ | $$ \textcolor{grey}{ -\frac{1}{x^2} } $$ | $$ \ln |x| + C $$ |
+| $$ a^x $$ | $$ a^x \ln a = \frac {a^x}{\log_a \mathrm{e}} $$ | $$ \frac {a^x}{\ln a} + C $$ |
+| $$ \mathrm{e}^{a x} $$ | $$ a \mathrm{e}^{a x} $$ | $$ \frac {\mathrm{e}^{a x}}{a} + C $$ |
+| $$ \textcolor{grey} {\mathrm{e}^x} $$ | $$ \textcolor{grey} {\mathrm{e}^x} $$ | $$ \textcolor{grey} {\mathrm{e}^x + C} $$ |
+| $$ \log_a x $$ | $$ \frac {\log_a \mathrm{e}}{x} = \frac {1}{x \ln a} $$ | |
+| $$ \textcolor{grey} {\ln x} $$ | $$ \textcolor{grey} {\frac {1}{x}} $$ | |
 | $$ \sin x $$ | $$ \cos x $$ | $$ - \cos x + C $$ |
 | $$ \sin a x $$ | $$ \textcolor{grey} a \cos a x $$ | $$ -\frac {1}{a} \cos a x + C $$ |
 | $$ \cos x $$ | $$ - \sin x $$ | $$ \sin x + C $$ |

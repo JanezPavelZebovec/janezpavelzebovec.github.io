@@ -37,7 +37,7 @@ logika"/>
         </a>
 
         <nav id="pot"><a href="/">dom</a> / <a href="/knjiznica/">knjiznica</a> / <a href="/knjiznica/racunstvo/">racunstvo</a></nav>
-        <p id="datum">Zadnja sprememba te strani: <time datetime="2026-11-26">2026-11-26</time></p>
+        <p id="datum">Zadnja sprememba te strani: <time datetime="2026-12-44">2026-12-44</time></p>
     </header>
     <nav>
         <ul>
@@ -854,12 +854,23 @@ logika"/>
             {a_{n+1}}{a_n} \]</span></p>
             <h3 id="Aritmeticno_zaporedje"><i>Aritmetično</i>
             zaporedje</h3>
+            <p>Razlika <span class="math inline">\(d\)</span> med členi
+            je stalna: <span class="math display">\[ a_{n+1} = a_n + d
+            \]</span></p>
+            <p>Neznan člen med dvema znanima členoma lahko torej
+            izračunamo z njunim povprečenjem (od koder vrsti zaporedja
+            tudi ime): <span class="math display">\[ a_n = \frac{a_{n-1}
+            + a_{n+1}}{2} \]</span></p>
             <p>Splošni člen: <span class="math display">\[ a_n = (n -
             1)d \]</span> Vsota zaporedja: <span class="math display">\[
             S_n = \frac{n}{2} (a_1 + a_n) = \frac{n}{2} ( 2a_1 + a_n)
             \]</span></p>
             <h3 id="Geometrijsko_zaporedje"><i>Geometrijsko</i>
             zaporedje</h3>
+            <p>Količnik med členi je stalen. Vsak člen je <span
+            class="math inline">\(k\)</span>-krat večji od svojega
+            predhodnika. <span class="math display">\[ a_{n+1} = k a_n;
+            \quad \frac{a_{n+1}}{a_n} = k \]</span></p>
             <p>Splošni člen: <span class="math display">\[ a_n = a_1
             k^{n-1} \]</span> Vsota zaporedja: <span
             class="math display">\[ S_n = a_1 \frac {k^n -1}{k - 1}
@@ -870,25 +881,38 @@ logika"/>
             <h4 id="Neskoncna_geometrijska_vrsta">Neskončna
             <i>geometrijska</i> vrsta</h4>
             <ul>
-            <li><p><span class="math inline">\(|k| &lt; 1\)</span> -
+            <li><span class="math inline">\(|k| &lt; 1\)</span> -
             <i>konvergentno</i> zaporedje, vsota neskončnega zaporedja
-            je končna;</p></li>
-            <li><p><span class="math inline">\(|k| \ge 1\)</span> -
+            je končna;</li>
+            <li><span class="math inline">\(|k| \ge 1\)</span> -
             <i>divergentno</i> zaporedje, vsota neskončnega zaporedja je
-            neskončna</p></li>
+            neskončna</li>
             </ul>
             <h3 id="Stevilske_vrste">Številske vrste</h3>
             <p>Da vrsta <i>konvergira</i>, morajo njeni členi
-            <i>konvergirati</i> proti 0.</p>
-            <p><span class="math display">\[ |k| &lt; 1; \lim_{n \to
-            \infty} S_n = \sum_{i=1}^{\infty} a_1 k^{i-1} =
-            \frac{a_1}{1-k} \]</span> <span class="math display">\[ a +
-            ak + ak^2 + ak^3 + ... = \frac{a}{a-k}; \lvert k \rvert &lt;
-            1 \]</span> <span class="math display">\[
+            <i>konvergirati</i> proti nekemu določenemu številu. Vrsta
+            <i>divergira</i>, če “<i>konvergira</i>” proti <span
+            class="math inline">\(-\infty\)</span> ali <span
+            class="math inline">\(+\infty\)</span>, oz. narašča/pada v
+            neskončnost.</p>
+            <div class="zgled">
+            <p>Primeri <i>konvergentnih</i> vrst: <span
+            class="math display">\[ \sum_{n=1}^{\infty} \frac{1}{n^r};
+            \quad r &gt; 1 \]</span> <span class="math display">\[
+            \sum_{n=1}^{\infty} \left( 1 + \frac{1}{n} \right) ^n =
+            \mathrm{e} \]</span> <span class="math display">\[
+            \sum_{n=1}^{\infty} \frac{1}{2^n} = 1 \]</span> <span
+            class="math display">\[ \lim_{n \to \infty} S_n =
+            \sum_{i=1}^{\infty} a_1 k^{i-1} = \frac{a_1}{1-k}; \quad |k|
+            &lt; 1 \]</span> <span class="math display">\[
+            \sum_{n=0}^{\infty} a k^n = a + ak + ak^2 + ak^3 + ... =
+            \frac{a}{a-k}; \quad \lvert k \rvert &lt; 1 \]</span></p>
+            Primeri <i>divergentnih</i> vrst: <span
+            class="math display">\[ \sum_{n=1}^{\infty} \frac{1}{n^r};
+            \quad r \leq 1 \]</span> <span class="math display">\[
             \sum_{n=1}^{\infty} \frac{1}{n} = \infty \]</span> <span
-            class="math inline">\(\sum_{n=1}^{\infty}
-            \frac{1}{n^r}\)</span> za <span class="math inline">\(r &gt;
-            1\)</span> <i>konvergira</i></p>
+            class="math display">\[ \sum_{n=1}^{\infty} (-1)^n \]</span>
+            </div>
             <h4 id="Pogoji_za_konvergenco_divergenco">Pogoji za
             <i>konvergenco</i> / <i>divergenco</i></h4>
             <p>Za vrsto z ne nujno <i>pozitivnimi</i> členi velja:</p>
@@ -897,12 +921,15 @@ logika"/>
             <span class="math inline">\(\sum \lvert a_n
             \rvert\)</span></li>
             <li>vrsta <i>konvergira</i> pogojno, če <i>konvergira</i>, a
-            ne <i>absolutno</i>
+            ne <i>absolutno</i>, torej je <i>konvergenca</i> odvisna od
+            <i>pozitivnosti</i> in <i>negativnosti</i> členov, torej
+            tudi od vrstnega reda členov – s premeščanjem členov lahko
+            vrsta <i>konvergira</i> v (skoraj?) poljubno število
             <ul>
             <li>Primer: <i>alternirajoča</i> vrsta:
             <ul>
-            <li>Leibnizev pogoj: če <i>absolutne</i> vrednosti členov
-            padajo proti nič, je vrsta <i>konvergenta</i></li>
+            <li><b>Leibnizev pogoj</b>: če <i>absolutne</i> vrednosti
+            členov padajo proti nič, je vrsta <i>konvergenta</i></li>
             </ul></li>
             </ul></li>
             </ul>
@@ -910,18 +937,18 @@ logika"/>
             <p><span class="math inline">\(\sum a_n\)</span> in <span
             class="math inline">\(\sum b_n\)</span> sta vrsti s
             <i>pozitivnimi členi</i> in velja <span
-            class="math inline">\(a_n \leq b_n\)</span>. Potem za vse
+            class="math inline">\(a_n \leq b_n\)</span>, potem za vse
             <span class="math inline">\(n\)</span> od nekod dalje
             velja:</p>
             <ul>
-            <li>če je <span class="math inline">\(\sum b_n\)</span>
-            <i>kovergentna</i>, potem je tudi <span
+            <li>če <span class="math inline">\(\sum b_n\)</span>
+            <i>konvergira</i>, potem tudi <span
             class="math inline">\(\sum a_n\)</span>
-            <i>kovergentna</i></li>
-            <li>če je <span class="math inline">\(\sum b_n\)</span>
-            <i>divergentna</i>, potem je tudi <span
-            class="math inline">\(\sum a_n\)</span>
-            <i>divergentna</i></li>
+            <i>konvergira</i></li>
+            <li>če <span class="math inline">\(\sum a_n\)</span>
+            <i>divergira</i>, potem tudi <span
+            class="math inline">\(\sum b_n\)</span>
+            <i>divergira</i></li>
             </ul>
             <h5 id="Kolicniski_pogoj">Količniški pogoj</h5>
             <p><span class="math inline">\(\sum a_n\)</span> je vrsta s
@@ -950,7 +977,7 @@ logika"/>
             <i>konvergentna</i> ali <i>divergentna</i></li>
             </ul>
             <h5 id="Raabejev_pogoj">Raabejev pogoj</h5>
-            <p>Ta pogoj je lahko uporaben, če data količniški in
+            <p>Ta pogoj je lahko uporaben, če dasta količniški in
             korenski 1.</p>
             <p><span class="math inline">\(\sum a_n\)</span> je vrsta s
             pozitivnimi členi in obstaja</p>
@@ -1270,10 +1297,10 @@ logika"/>
             hkrati proti 0 ali pa obe hkrati proti <span
             class="math inline">\(\pm \infty\)</span> pri <span
             class="math inline">\(x \to x_0\)</span>. Če obstaja limita
-            <span class="math inline">\(\lim_{x \to x_0}
-            \frac{f&#39;(x)}{g&#39;(x)}\)</span>, obstaja tudi njen
-            enaka limita <span class="math inline">\(\lim_{x \to 0}
-            \frac{f(x)}{g(x)}\)</span>.</p>
+            <span class="math display">\[ \lim_{x \to x_0}
+            \frac{f&#39;(x)}{g&#39;(x)} \]</span> obstaja tudi njen
+            enaka limita <span class="math display">\[ \lim_{x \to 0}
+            \frac{f(x)}{g(x)} \]</span>.</p>
             <p>Osnovne limite:</p>
             <p><span class="math display">\[ \lim_{n \to \infty} C = C
             \]</span> <span class="math display">\[ \lim_{n \to \infty}
@@ -1303,6 +1330,10 @@ logika"/>
             katerega velja:</p>
             <p><span class="math display">\[ \frac{f(b) - f(a)}{b - a} =
             f&#39;(c) \]</span></p>
+            <p>Odvod ulomka dveh <i>funkcij</i>: <span
+            class="math display">\[ \left( \frac{f(x)}{g(x)}
+            \right)&#39; = \frac{f&#39;(x) g(x) - f(x)
+            g&#39;(x)}{g^2(x)} \]</span></p>
             <p>Integral je obratna funkcija odvoda.</p>
             <p>V spodnji preglednici so neosnovni (oz. <i>bolj</i>
             neosnovni) integrali sivo obarvani.</p>
@@ -1337,162 +1368,173 @@ logika"/>
             \]</span></td>
             </tr>
             <tr class="odd">
-            <td><span class="math display">\[ a x \]</span></td>
-            <td><span class="math display">\[ a \]</span></td>
-            <td><span class="math display">\[ \textcolor{grey} {a \frac
-            {x^2}{2}+C} \]</span></td>
+            <td><span class="math display">\[ a x^r \]</span></td>
+            <td><span class="math display">\[ a r x^{r-1} \]</span></td>
+            <td><span class="math display">\[ a \frac{x^{r+1}}{r+1} + C
+            \]</span></td>
             </tr>
             <tr class="even">
-            <td><span class="math display">\[ \textcolor{grey} {x}
+            <td><span class="math display">\[ \textcolor{grey}{a x}
             \]</span></td>
-            <td><span class="math display">\[ \textcolor{grey} {1}
+            <td><span class="math display">\[ \textcolor{grey}{a}
             \]</span></td>
-            <td><span class="math display">\[ \textcolor{grey} {\frac
+            <td><span class="math display">\[ \textcolor{grey}{a \frac
             {x^2}{2}+C} \]</span></td>
             </tr>
             <tr class="odd">
-            <td><span class="math display">\[ x^r \]</span></td>
-            <td><span class="math display">\[ rx^{r-1} \]</span></td>
-            <td><span class="math display">\[ \frac {x^{r+1}}{r+1} + C
+            <td><span class="math display">\[ \textcolor{grey}{x}
             \]</span></td>
+            <td><span class="math display">\[ \textcolor{grey}{1}
+            \]</span></td>
+            <td><span class="math display">\[ \textcolor{grey}{\frac
+            {x^2}{2}+C} \]</span></td>
             </tr>
             <tr class="even">
+            <td><span class="math display">\[ \textcolor{grey}{x^r}
+            \]</span></td>
+            <td><span class="math display">\[ \textcolor{grey}{rx^{r-1}}
+            \]</span></td>
+            <td><span class="math display">\[ \textcolor{grey}{\frac
+            {x^{r+1}}{r+1} + C} \]</span></td>
+            </tr>
+            <tr class="odd">
             <td><span class="math display">\[ x^x \]</span></td>
-            <td><span class="math display">\[ x^x (ln x + 1)
+            <td><span class="math display">\[ x^x (\ln x + 1)
             \]</span></td>
             <td></td>
             </tr>
-            <tr class="odd">
-            <td><span class="math display">\[ x^{-1} \]</span></td>
-            <td><span class="math display">\[ \textcolor{grey} {-x^{-2}}
-            \]</span></td>
+            <tr class="even">
+            <td><span class="math display">\[ \frac{1}{x} \]</span></td>
+            <td><span class="math display">\[ \textcolor{grey}{
+            -\frac{1}{x^2} } \]</span></td>
             <td><span class="math display">\[ \ln |x| + C \]</span></td>
             </tr>
-            <tr class="even">
+            <tr class="odd">
             <td><span class="math display">\[ a^x \]</span></td>
             <td><span class="math display">\[ a^x \ln a = \frac
-            {a^x}{log_a \mathrm{e}} \]</span></td>
-            <td><span class="math display">\[ \frac {a^x}{lna} + C
+            {a^x}{\log_a \mathrm{e}} \]</span></td>
+            <td><span class="math display">\[ \frac {a^x}{\ln a} + C
             \]</span></td>
             </tr>
-            <tr class="odd">
-            <td><span class="math display">\[ \textcolor{grey} {e^x}
+            <tr class="even">
+            <td><span class="math display">\[ \mathrm{e}^{a x}
             \]</span></td>
+            <td><span class="math display">\[ a \mathrm{e}^{a x}
+            \]</span></td>
+            <td><span class="math display">\[ \frac {\mathrm{e}^{a
+            x}}{a} + C \]</span></td>
+            </tr>
+            <tr class="odd">
+            <td><span class="math display">\[ \textcolor{grey}
+            {\mathrm{e}^x} \]</span></td>
             <td><span class="math display">\[ \textcolor{grey}
             {\mathrm{e}^x} \]</span></td>
             <td><span class="math display">\[ \textcolor{grey}
             {\mathrm{e}^x + C} \]</span></td>
             </tr>
             <tr class="even">
-            <td><span class="math display">\[ \mathrm{e}^{a x}
-            \]</span></td>
-            <td><span class="math display">\[ a e^{a x} \]</span></td>
-            <td><span class="math display">\[ \frac {\mathrm{e}^{a
-            x}}{a} + C \]</span></td>
-            </tr>
-            <tr class="odd">
             <td><span class="math display">\[ \log_a x \]</span></td>
-            <td><span class="math display">\[ \frac {1}{x \ln a} = \frac
-            {\log_a \mathrm{e}}{x} \]</span></td>
+            <td><span class="math display">\[ \frac {\log_a
+            \mathrm{e}}{x} = \frac {1}{x \ln a} \]</span></td>
             <td></td>
             </tr>
-            <tr class="even">
-            <td><span class="math display">\[ \textcolor{grey} {ln x}
+            <tr class="odd">
+            <td><span class="math display">\[ \textcolor{grey} {\ln x}
             \]</span></td>
             <td><span class="math display">\[ \textcolor{grey} {\frac
             {1}{x}} \]</span></td>
             <td></td>
             </tr>
-            <tr class="odd">
+            <tr class="even">
             <td><span class="math display">\[ \sin x \]</span></td>
             <td><span class="math display">\[ \cos x \]</span></td>
             <td><span class="math display">\[ - \cos x + C
             \]</span></td>
             </tr>
-            <tr class="even">
+            <tr class="odd">
             <td><span class="math display">\[ \sin a x \]</span></td>
             <td><span class="math display">\[ \textcolor{grey} a \cos a
             x \]</span></td>
             <td><span class="math display">\[ -\frac {1}{a} \cos a x + C
             \]</span></td>
             </tr>
-            <tr class="odd">
+            <tr class="even">
             <td><span class="math display">\[ \cos x \]</span></td>
             <td><span class="math display">\[ - \sin x \]</span></td>
             <td><span class="math display">\[ \sin x + C \]</span></td>
             </tr>
-            <tr class="even">
+            <tr class="odd">
             <td><span class="math display">\[ \cos a x \]</span></td>
             <td><span class="math display">\[ \textcolor{grey} - a \sin
             a x \]</span></td>
             <td><span class="math display">\[ \frac {1}{a} \sin a x + C
             \]</span></td>
             </tr>
-            <tr class="odd">
+            <tr class="even">
             <td><span class="math display">\[ \tan x \]</span></td>
             <td><span class="math display">\[ \frac {1}{cos^2x}
             \]</span></td>
             <td></td>
             </tr>
-            <tr class="even">
+            <tr class="odd">
             <td><span class="math display">\[ \frac {1}{\cos^2 x}
             \]</span></td>
             <td></td>
             <td><span class="math display">\[ \tan x + C \]</span></td>
             </tr>
-            <tr class="odd">
+            <tr class="even">
             <td><span class="math display">\[ \cot x \]</span></td>
             <td><span class="math display">\[ - \frac {1}{\sin^2 x}
             \]</span></td>
             <td></td>
             </tr>
-            <tr class="even">
+            <tr class="odd">
             <td><span class="math display">\[ \frac {1}{\sin^2 x}
             \]</span></td>
             <td></td>
             <td><span class="math display">\[ - \cot x + C
             \]</span></td>
             </tr>
-            <tr class="odd">
+            <tr class="even">
             <td><span class="math display">\[ \arcsin x \]</span></td>
             <td><span class="math display">\[ \frac {1}{\sqrt {1 - x^2}}
             \]</span></td>
             <td></td>
             </tr>
-            <tr class="even">
+            <tr class="odd">
             <td><span class="math display">\[ \frac {1}{\sqrt {1 -
             x^2}}\]</span></td>
             <td></td>
             <td><span class="math display">\[ \arcsin x + C
             \]</span></td>
             </tr>
-            <tr class="odd">
+            <tr class="even">
             <td><span class="math display">\[ \arccos x \]</span></td>
             <td><span class="math display">\[ - \frac {1}{\sqrt {1 -
             x^2}} \]</span></td>
             <td></td>
             </tr>
-            <tr class="even">
+            <tr class="odd">
             <td><span class="math display">\[ \arctan x \]</span></td>
             <td><span class="math display">\[ \frac {1}{1 + x^2}
             \]</span></td>
             <td></td>
             </tr>
-            <tr class="odd">
+            <tr class="even">
             <td><span class="math display">\[ \frac {1}{x^2 + 1}
             \]</span></td>
             <td></td>
             <td><span class="math display">\[ \arctan x + C
             \]</span></td>
             </tr>
-            <tr class="even">
+            <tr class="odd">
             <td><span class="math display">\[ \frac {1}{x^2 + a^2}
             \]</span></td>
             <td></td>
             <td><span class="math display">\[ \frac {1}{a} \arctan \frac
             {x}{a} + C \]</span></td>
             </tr>
-            <tr class="odd">
+            <tr class="even">
             <td><span class="math display">\[ \operatorname{arccot} x
             \]</span></td>
             <td><span class="math display">\[ - \frac {1}{1 + x^2}

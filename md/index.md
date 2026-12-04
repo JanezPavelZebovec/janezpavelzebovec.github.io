@@ -1,4 +1,4 @@
----
+/---
 title: Janez Pavel Žebovec
 date: 2026-11-29
 description: Osebna spletna stran
@@ -23,7 +23,7 @@ vsi moji javni spletni računi – tako družabni, kot tudi *projektni*.
       so v rabi v „slovenščini“
     - [Slovar slovenske angleščine](/visoka_slovenscina/ssa) – angleške besede,
       ki so v rabi v „slovenščini“
-    - [Propad slovenščine](/visoka_slovenscina/propad_slovenscine) – nekaj
+    - [Propad slovenščine](/visoka_slovenscina/propad_slovenscine/) – nekaj
       primerov propada
 - [Zvezdoslovna ura](/zvezdoslovna_ura/) – predstavitev vesolja kot ure
     - [Opombe k Zvezdoslovni uri](/zvezdoslovna_ura/opombe_k_zvezdoslovni_uri)

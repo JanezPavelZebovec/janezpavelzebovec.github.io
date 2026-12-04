@@ -1,20 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/css" href="https://www.xml-sitemaps.com/css/sitemap.css"?>
+
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
        <loc>https://janezpavelzebovec.net/</loc>
-       <lastmod>2026-08-31T16:39:41+00:00</lastmod>
+       <lastmod>2026-11-30T11:06:44+00:00</lastmod>
        <priority>1.0000</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/visoka_slovenscina/</loc>
-       <lastmod>2026-08-31T09:03:12+00:00</lastmod>
+       <lastmod>2026-11-21T01:00:39+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/visoka_slovenscina/prepovedane_besede</loc>
-       <lastmod>2026-09-10T15:56:25+00:00</lastmod>
+       <lastmod>2026-10-19T15:13:52+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://janezpavelzebovec.net/visoka_slovenscina/ssn</loc>
+       <lastmod>2026-10-21T14:43:07+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://janezpavelzebovec.net/visoka_slovenscina/ssa</loc>
+       <lastmod>2026-10-10T16:15:12+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://janezpavelzebovec.net/visoka_slovenscina/propad_slovenscine</loc>
+       <lastmod>2026-10-21T14:43:07+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
@@ -24,7 +39,7 @@
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/zvezdoslovna_ura/opombe_k_zvezdoslovni_uri</loc>
-       <lastmod>2026-07-06T07:41:58+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:10+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
@@ -34,17 +49,17 @@
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/programje</loc>
-       <lastmod>2026-07-22T07:34:49+00:00</lastmod>
+       <lastmod>2026-11-24T22:42:12+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/moj_linux/</loc>
-       <lastmod>2026-09-12T08:02:20+00:00</lastmod>
+       <lastmod>2026-11-30T11:06:45+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/dnevnik</loc>
-       <lastmod>2026-09-12T08:02:19+00:00</lastmod>
+       <lastmod>2026-11-30T11:06:44+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
@@ -54,27 +69,22 @@
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/seznami</loc>
-       <lastmod>2026-09-12T08:02:21+00:00</lastmod>
+       <lastmod>2026-11-16T08:32:04+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/umovanje</loc>
-       <lastmod>2026-09-10T15:56:25+00:00</lastmod>
+       <lastmod>2026-11-26T13:51:10+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/</loc>
-       <lastmod>2026-07-05T10:30:19+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:13+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
-       <loc>https://janezpavelzebovec.net/visoka_slovenscina/propad_slovenscine</loc>
-       <lastmod>2026-07-06T07:41:58+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://janezpavelzebovec.net/visoka_slovenscina/ssa</loc>
-       <lastmod>2026-09-10T15:56:25+00:00</lastmod>
+       <loc>https://janezpavelzebovec.net/visoka_slovenscina/prepovedani_izrazi</loc>
+       <lastmod>2026-11-30T11:06:45+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
@@ -84,7 +94,7 @@
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/linux</loc>
-       <lastmod>2026-09-12T08:02:19+00:00</lastmod>
+       <lastmod>2026-12-01T22:15:41+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
@@ -119,7 +129,7 @@
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/moj_linux/home/janezpavel/.local/bin/posnetki</loc>
-       <lastmod>2026-05-03T10:13:31+00:00</lastmod>
+       <lastmod>2026-10-06T17:32:08+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
@@ -174,7 +184,7 @@
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/moj_linux/home/janezpavel/.config/sxhkd/sxhkdrc</loc>
-       <lastmod>2026-05-03T10:15:18+00:00</lastmod>
+       <lastmod>2026-10-06T17:33:36+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
@@ -188,88 +198,98 @@
        <priority>0.6400</priority>
   </url>
   <url>
+       <loc>https://janezpavelzebovec.net/klarinet/</loc>
+       <lastmod>2026-11-30T11:06:44+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
        <loc>https://janezpavelzebovec.net/knjiznica/racunstvo</loc>
-       <lastmod>2026-08-26T08:00:15+00:00</lastmod>
+       <lastmod>2026-11-26T13:51:10+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/rodoslovje</loc>
-       <lastmod>2026-07-06T07:41:56+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://janezpavelzebovec.net/knjiznica/naravoslovje</loc>
-       <lastmod>2026-09-10T15:56:24+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://janezpavelzebovec.net/knjiznica/snovoslovje</loc>
-       <lastmod>2026-07-06T07:41:56+00:00</lastmod>
+       <lastmod>2026-11-26T13:51:10+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/zivoslovje</loc>
-       <lastmod>2026-07-06T07:41:56+00:00</lastmod>
+       <lastmod>2026-10-30T07:56:19+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://janezpavelzebovec.net/knjiznica/naravoslovje</loc>
+       <lastmod>2026-11-26T13:51:10+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://janezpavelzebovec.net/knjiznica/snovoslovje</loc>
+       <lastmod>2026-11-25T15:50:13+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/racunalniski_jeziki</loc>
-       <lastmod>2026-09-10T15:56:24+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:15+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/jeziki/slovenscina</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:13+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/jeziki/latinscina</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:13+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/jeziki/anglescina</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:13+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/pisave/grska_abeceda</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:14+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/pisave/aramejska_abeceda</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:14+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/pisave/cirilica</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:13+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/pisave/slovenske_pisave</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:14+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/pisave/shawova_abeceda</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:14+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/krscanstvo</loc>
-       <lastmod>2026-07-06T07:41:56+00:00</lastmod>
+       <lastmod>2026-11-21T01:00:38+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-30T07:56:18+00:00</lastmod>
+       <priority>0.5120</priority>
+  </url>
+  <url>
+       <loc>https://janezpavelzebovec.net/klarinet/prijemi.csv</loc>
+       <lastmod>2026-11-30T11:06:19+00:00</lastmod>
        <priority>0.5120</priority>
   </url>
   <url>
        <loc>https://janezpavelzebovec.net/knjiznica/jezikoslovje/pisave/</loc>
-       <lastmod>2026-07-06T07:41:55+00:00</lastmod>
+       <lastmod>2026-10-10T16:15:14+00:00</lastmod>
        <priority>0.5120</priority>
   </url>
 </urlset>

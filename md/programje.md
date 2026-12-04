@@ -1,22 +1,44 @@
 ---
 title: Programje
-date: 2026-11-24
+date: 2026-12-02
 description: Pogled na programje s seznamom dobrih programov
 keywords: programska oprema, programi, Linux
 author: Janez Pavel Žebovec
 ---
 
-Za ureditev sistema, kot ga imam jaz, glej stran [Moj Linux](/moj_linux/).
+<small>Za ureditev *sistema*/okolja, kot ga imam jaz, glej stran
+[Moj Linux](/moj_linux/).</small>
 
 # Programje
 
-Večina ljudi se dandanes zadovolji s slabo programsko opremo, s tem pa se ne le trpinčijo, temveč jo tudi podpirajo. In čeprav mnogi jadikujejo zaradi zasebnosti, varnosti in podobnega, pri tem pa se niti malo ne potrudijo imeti nadzora nad tem, kaj programi sploh počnejo na *njihovi* napravi - vrhovno oblast nad njihovimi lastnimi napravami prepuščajo velepodjetjem, kot so [Microsoft](https://www.microsoft.com/), [Google](https://about.google/), [Apple](https://www.apple.com/) ... Žalostno je, da družba sama (in celo šole!) mnoge sili v njihovo rabo.
+Mnogi vrhovno oblast nad svojimi napravami brez pomisleka prepuščajo
+velepodjetjem, kot so [Microsoft](https://www.microsoft.com/),
+[Google](https://about.google/) in [Apple](https://www.apple.com/), pri tem pa
+se zapirajo v neka zaprtokodna okolja in prodajajo svojo zasebnost za njihove
+izdelke.  Žalostno je, da mnogi ne poznajo ničesar drugega razen izdelkov teh
+podjetij. Za to je krivo tudi šolstvo, ki je eden izmed glavnih krivcev za
+računalniško nerazgledanost in neukost. Na učiliščih se uči uporabljati skoraj
+izključno Microsoftove izdelke, namesto da bi se delalo na nekem osnovnem
+poznavanju delovanja računalnika, spoznavanju raznovrstnih orodij, s čimer bi se
+resnično *digitalno* opismenjevali.
 
-Žalostno dejstvo je tudi to, da mnogi vsakodnevni uporabniki računalnika kljub redni rabi ostajajo računalniško nepismeni - pa ne gre le za omejeno, neizkoriščeno rabo računalniške zmogljivosti (te ni zares za grjati), temveč za napačno rabo uporabljanih zmogljivosti.
+Med izdelki velepodjetij in odprtokodnimi orodji je velika razlika v
+usmerjenosti. Podjetja težijo k **izdelkom**, ki so čim lepši na pogled, ki
+ponujajo kar največ možnosti in skratka pritegnejo predvsem neuke uporabnike,
+katerim lahko potem te izdelke prodajo. Na drugi strani pa so odprtokodna
+**orodja**, katerih namen je biti orodje, opraviti neko nalogo in opraviti jo
+dobro, učinkovito; privlačnost je pogosto postranskega pomena. To sta zelo
+različna pogleda, ki dajeta tudi zelo različne *rezultate*. 
 
-## Računalnik
+Ta stran je seznam nekaterih dobrih orodij (*programov*), večinoma odprtokodnih,
+ki jih večina ljudi ne pozna, kljub njihovi kakovosti (številni prekašajo
+izdelke velepodjetij) in brezplačnosti (učilišča in javne uprave vsako leto
+zapravijo milijone na primerljivo dobrih ali celo slabših orodjih).
 
-Večinoma so tu programi, ki jih sam uporabljam, nekateri pa za določene naloge primerljivo dobri tem, ki jih sam uporabljam.
+## Osebni računalnik
+
+Večinoma so tu programi, ki jih sam uporabljam, nekateri pa za določene naloge
+primerljivo dobri tem, ki jih sam uporabljam.
 
 | program | namembnost | Debianov paket | opombe |
 | --- | --- | --- | --- |
@@ -56,7 +78,8 @@ Moji izbrani programi po namembnosti:
 - [Gimp](https://www.gimp.org/): urejevalnik slik (posebaj točkastih)
 - [Gramps](https://gramps-project.org/): rodoslovje
 - [Inkscape](https://inkscape.org/): urejevalnik SVG
-- [JOSM](https://josm.openstreetmap.de/): urejevalnik zemljevida [Open Street Map](https://www.openstreetmap.org/)
+- [JOSM](https://josm.openstreetmap.de/): urejevalnik zemljevida
+  [Open Street Map](https://www.openstreetmap.org/)
 - [Linux Debian](https://www.debian.org/): računalniški vršilec (*operacijski sistem*)
 - [MPV Media Player](https://mpv.io/): predvajalnik posnetkov
 - [Musescore](https://musescore.org/): urejevalnik notnih zapisov
@@ -64,11 +87,6 @@ Moji izbrani programi po namembnosti:
 - [SolveSpace](https://solvespace.com/): 3R (in 2R) urejevalnik
 - [VIM](https://www.vim.org/): urejevalnik golega besedila
 - [Zathura](https://pwmt.org/projects/zathura/): ogledovalnik PDF
-
-### Barvne palete
-
-- [Gruvbox](https://github.com/morhetz/gruvbox) ([neuradno spletišče](https://gruvbox.org/))
-- [Gruvbox Material](https://github.com/sainnhe/gruvbox-material)
 
 ### Razširitve za brskalnik
 
@@ -88,7 +106,9 @@ Moji izbrani programi po namembnosti:
 
 ### Programi za Linux
 
-Sucklessove programe je priporočljivo namestiti kar iz vira - neposredno s [Suckless.org](https://suckless.org/), ker jih običajno želiš prilagoditi svojim potrebam.
+Sucklessove programe je priporočljivo namestiti kar iz vira - neposredno s
+[Suckless.org](https://suckless.org/), ker jih običajno želiš prilagoditi svojim
+potrebam.
 
 | program | namembnost | Debianov paket | opombe |
 | --- | --- | --- | --- |
@@ -116,11 +136,14 @@ Sucklessove programe je priporočljivo namestiti kar iz vira - neposredno s [Suc
 | [YT-DLP](https://github.com/yt-dlp/yt-dlp) | prenašanje posnetkov z YouTuba (in drugod; iz terminala) | [yt-dlp](https://packages.debian.org/sid/yt-dlp) | |
 | [pdfjam](https://github.com/pdfjam/pdfjam) | združevanje PDF-jev | | je del Debianovega paketa *texlive-extra-utils* |
 
-Večino navedenih programov zgoraj uporabljam tudi sam - več ali manj (kar je odvisno tudi od namembnosti). 
+Večino navedenih programov zgoraj uporabljam tudi sam - več ali manj (kar je
+odvisno tudi od namembnosti). 
 
 ## Dlančnik
 
-F-Droid ponuja nameščanje odprtokodnih orodij za [Android](https://www.android.com/) iz knjižnice [Free and Open Source Software](https://freeopensourcesoftware.org/).
+F-Droid ponuja nameščanje odprtokodnih orodij za
+[Android](https://www.android.com/) iz knjižnice [Free and Open Source
+Software](https://freeopensourcesoftware.org/).
 
 | program | namembnost | F-Droid (odprtokodno) | Google Play | opombe |
 | --- | --- | --- | --- |
@@ -183,12 +206,30 @@ Orodja:
 - [Track & Graph](https://samamco.github.io/track-and-graph/): beleženje
 - [Windy](https://windy.app/): vremenski zemljevid
 
+## Strežnik
+
+### *Analitika* spletišča
+
+- [Plausible](https://plausible.io/) – *analitika* spletišča
+    - [*koda* za samogostovanje na GitHubu](https://github.com/plausible/community-edition/)
+
+### Pregled Gita
+
+- [Gitea](https://about.gitea.com/) – nekaj podobnega GitHubu
+- [Stagit](https://codemadness.org/stagit.html) – ustvari *statične* strani za
+  pregled sprememb v Gitu
+
 ## Sporazumevalni *standardi*
 
 Za primerjavo Matrix in XMPP glej [Luke Smith: Matrix vs. XMPP](https://lukesmith.xyz/articles/matrix-vs-xmpp/).
 
 - [Matrix](https://matrix.org/)
 - [XMPP](https://xmpp.org/)
+
+## Barvne palete
+
+- [Gruvbox](https://github.com/morhetz/gruvbox) ([neuradno spletišče](https://gruvbox.org/))
+- [Gruvbox Material](https://github.com/sainnhe/gruvbox-material)
 
 ## Druge storitve
 
