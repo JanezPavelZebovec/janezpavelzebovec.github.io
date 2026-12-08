@@ -340,6 +340,7 @@ Podatke OSM združujejo z API-ji o položajih avtobusov in podobno.
 - [Jaka Černetič: IJPP Tracker](https://tracker.cernetic.cc/) – avtobusi in
   vlaki v omrežju Integriranega javnega potniškega prometa (IJPP)
 - [Kajros](https://kajros.app/)
+- [Tilaa](https://tilaa.app/)
 - [Točen.si](https://tocen.si/#/) – točni časi prihodov avtobusov z njihovimi
   trenutnimi položaji
 - [Zamudil.si](https://zamudil.si/) – zamude vlakov Slovenskih železnic

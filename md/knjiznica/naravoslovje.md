@@ -1,6 +1,6 @@
 ---
 title: Naravoslovje
-date: 2026-11-24
+date: 2026-12-05
 description: Naravni zakoni
 keywords: naravoslovje, fizika
 author: Janez Pavel Žebovec
@@ -429,25 +429,28 @@ je pravokotna na os vrtenja, oz. na *vektor* $\omega$. Če obstaja ta prečna
 vrtilna količina, lahko torej celotna vrtilna količina ni vzporedna kotni
 hitrosti. Do tega pride, če težišče telesa ne leži na osi vrtenja.
 
-### Ubežne hitrosti
-(*kozmične* hitrosti)
+### *Kozmične* hitrosti
 
-**1. ubežna hitrost** $v_I$: kako hitro bi se morala Zemlja vrteti, da bi
-sredobežni pospešek premagal težnost
+**1. *kozmična* hitrost** $v_I$: s kakšno hitrostjo bi morali predmet tik nad
+površino Zemlje, da bi ta ravno obkrožil Zemljo; ali kako hitro bi se morala
+Zemlja vrteti, da bi sredobežni pospešek premagal težnost
 <div class="izpeljava">
 $$ F_c = F_g \\
     \implies \frac{m v^2}{R_Z} = \frac{K m M_Z}{R_Z^2} = m g \\
     \implies v_{K1} = \sqrt{R_Z g} = 8 \frac{km}{s} $$
 </div>
 
-**2. ubežna hitrost** $v_{II}$: pobeg Zemlji glede na Zemljo
+**2. *kozmična* hitrost** $v_{II}$ / **ubežna hitrost**: začetna navpična
+hitrost, potrebna, da izstrelek ravno še premaga privlačnost Zemlje, oz. ubeži
+Zemlji
 <div class="izpeljava">
 $$ W_k = - W_p \\
     \implies \frac{m v_{II}^2}{2} = \frac{m M_Z K R_Z}{R_Z^2} = m g R_Z \\
     \implies v_{II} = \sqrt{2 R_Z g} = \sqrt{2} v_I = 11,2 \frac{km}{s} $$
 </div>
 
-**3. ubežna hitrost** $v_{III}$: pobeg Soncu glede na Sonce
+**3. *kozmična* hitrost** $v_{III}$: hitrost, potrebna, da izstrelek ubeži tudi
+privlačnosti Sonca in nadaljuje pot v medzvezdni prostor
 <div class="izpeljava">
 $$ \frac{m v_{III}^2}{2} = \frac{m M_S K}{d} \\
     \implies v_{III} = \sqrt{\frac{2 M_S K}{d}} = 42 \frac{km}{s} $$
@@ -455,6 +458,9 @@ Velja tudi:
 $$ v_{III} = (V_{II} - v_0)^2 + v_{II}^2 $$
 kjer je $v_0$ hitrost, ki jo že imamo zaradi kroženja Zemlje
 </div>
+
+**4. *kozmična* hitrost** $v_{IV}$: hitrost, potrebna, da izstrelek ubeži
+privlačnosti osvetja (*galaksije*) Rimska cesta
 
 ## Ravnovesje
 

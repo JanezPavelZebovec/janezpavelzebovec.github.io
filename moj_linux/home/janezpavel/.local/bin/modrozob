@@ -1,0 +1,110 @@
+#!/bin/bash
+
+# izbere napravo in vrne samo MAC naslov
+izberi_napravo() {
+    bluetoothctl devices "$@" \
+        | dmenu -i -l 10 -p "Naprava:" \
+        | awk '{print $1}' \
+        2>&1
+    [ -z "$naprava" ] && exit 0
+}
+
+nastavi_dolzino='Nastavi drugo dolžino iskanja.'
+# Izbrano število sekund išče naprave v bližini
+iskanje() {
+    pkill -STOP -x slstatus # prekine slstatus, da ne bo prepisal sporočila
+    xsetroot -name "Pridobivam naprave v bližini (${1} s) ..."
+    bluetoothctl --timeout "$1" scan on >/dev/null
+    pkill -CONT -x slstatus # slstatus takoj prepiše sporočilo z normalnim stanjem
+}
+
+#==========================================
+
+bluetoothctl power on >/dev/null
+
+poziv='Kaj hočeš z Bluetooth?'
+izbor=(
+    'Ugasni' # power off
+    'Poveži' # connect
+    'Odveži' # disconnect
+    'Seznani' # pair
+    'Pozabi' # cancel-pairing
+    'Zaupaj' # trust
+    'Ne_zaupaj' # untrust
+    'Blokiraj' # block
+    'Odblokiraj' # unblock
+    'Odstrani' # remove
+    )
+odziv=`printf "%s\n" "${izbor[@]}" | dmenu -sb "#458588" -sf "#222222" -i -p "$poziv"`
+
+# če uporabnik prekliče
+[ -z "$odziv" ] && exit 0
+
+case "$odziv" in
+    "Ugasni")
+        bluetoothctl power off
+        ;;
+    "Poveži") 
+        naprava="$(izberi_napravo)"
+        bluetoothctl connect $naprava
+        ;;
+    "Odveži") 
+        naprava="$(izberi_napravo Connected)"
+        bluetoothctl disconnect $naprava
+        ;;
+    "Seznani")
+        trap 'pkill -CONT -x slstatus' EXIT # če skripto prekineš, slstatus ne ostane ustavljen
+        dolzina=5
+
+        while true; do
+            iskanje "$dolzina"
+
+            izbira=$(
+                {
+                    bluetoothctl devices
+                    echo "$nastavi_dolzino"
+                } | dmenu -i -l 10 -p "Naprava:"
+            )
+            [ -z "$izbira" ] && exit 0
+
+            if [ "$izbira" = "$nastavi_dolzino" ]; then
+                vnos=$(dmenu -p "Dolžina iskanja [s]:" </dev/null)
+                [ -z "$vnos" ] && exit 0
+                # sprejmi samo pozitivno celo število, sicer ostane stara vrednost
+                if [[ "$vnos" =~ ^[0-9]+$ ]] && [ "$vnos" -gt 0 ]; then
+                    dolzina=$vnos
+                fi
+                continue          # nov krog: ponovno iskanje
+            fi
+
+            naprava=${izbira##* } # zadnja beseda v vrstici = MAC
+            bluetoothctl pair "$naprava"
+            break
+        done
+    ;;
+    "Pozabi")
+        naprava="$(izberi_napravo Paired)"
+        bluetoothctl cancel-pairing $naprava
+    ;;
+    "Zaupaj")
+        naprava="$(izberi_napravo)"
+        bluetoothctl trust $naprava
+    ;;
+    "Ne_zaupaj")
+        naprava="$(izberi_napravo Trusted)"
+        bluetoothctl untrust $naprava
+    ;;
+    "Blokiraj")
+        naprava="$(izberi_napravo)"
+        bluetoothctl block $naprava
+    ;;
+    "Odblokiraj")
+        naprava="$(izberi_napravo)"
+        bluetoothctl unblock $naprava
+    ;;
+    "Odstrani")
+        naprava="$(izberi_napravo)"
+        bluetoothctl remove $naprava
+    ;;
+    #*) odziv ;;
+esac

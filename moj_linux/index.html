@@ -32,7 +32,7 @@ sistema"/>
         </a>
 
         <nav id="pot"><a href="/">dom</a> / <a href="/moj_linux/">moj_linux</a> / <a href="/moj_linux/index/">index</a></nav>
-        <p id="datum">Zadnja sprememba te strani: <time datetime="2026-11-29">2026-11-29</time></p>
+        <p id="datum">Zadnja sprememba te strani: <time datetime="2026-12-08">2026-12-08</time></p>
     </header>
     <nav>
         <ul>
@@ -138,6 +138,7 @@ sistema"/>
         <li><a href="#DWM" id="toc-DWM">DWM</a></li>
         <li><a href="#LF" id="toc-LF">LF</a></li>
         </ul></li>
+        <li><a href="#Bluetooth" id="toc-Bluetooth">Bluetooth</a></li>
         </ul></li>
         <li><a href="#Se_za_narediti" id="toc-Se_za_narediti">Še za
         narediti</a></li>
@@ -234,19 +235,30 @@ sistema"/>
             <li><a
             href="/moj_linux/home/janezpavel/.local/bin/johm">johm</a></li>
             <li><a
-            href="/moj_linux/home/janezpavel/.local/bin/namesti-usb">namesti-usb</a></li>
+            href="/moj_linux/home/janezpavel/.local/bin/modrozob">modrozob</a>
+            – upravljanje z Bluetoothom (DMenu)</li>
             <li><a
-            href="/moj_linux/home/janezpavel/.local/bin/posnetki">posnetki</a></li>
+            href="/moj_linux/home/janezpavel/.local/bin/namesti-usb">namesti-usb</a>
+            – nameščanje ključka (DMenu)</li>
             <li><a
-            href="/moj_linux/home/janezpavel/.local/bin/raba">raba</a></li>
+            href="/moj_linux/home/janezpavel/.local/bin/posnetki">posnetki</a>
+            – ustvarjanje posnetkov zaslona (DMenu)</li>
             <li><a
-            href="/moj_linux/home/janezpavel/.local/bin/raba-izbira">raba-izbira</a></li>
+            href="/moj_linux/home/janezpavel/.local/bin/raba">raba</a> –
+            ročno beleženje uporabe računalnika</li>
             <li><a
-            href="/moj_linux/home/janezpavel/.local/bin/raba-statistika">raba-statistika</a></li>
+            href="/moj_linux/home/janezpavel/.local/bin/raba-izbira">raba-izbira</a>
+            – izbira rabe računalnika za beleženje z <b>raba</b>
+            (DMenu)</li>
+            <li><a
+            href="/moj_linux/home/janezpavel/.local/bin/raba-statistika">raba-statistika</a>
+            – ustvarjanje statistike uporabe računalnik</li>
             <li><a
             href="/moj_linux/home/janezpavel/.local/bin/status-bar">status-bar</a></li>
             <li><a
-            href="/moj_linux/home/janezpavel/.local/bin/ugasni">ugasni</a></li>
+            href="/moj_linux/home/janezpavel/.local/bin/ugasni">ugasni</a>
+            – ugašanje, pošiljanje v spanje, ponovno zaganje računalnika
+            (DMenu)</li>
             </ul></li>
             <li>viri/
             <ul>
@@ -1451,6 +1463,63 @@ readpw(dpy, &amp;rr, locks, nscreens, hash);</code></pre>
             nastavitveno datoteko <a
             href="/moj_linux/home/janezpavel/.config/lf/lfrc"><b>lfrc</b></a>
             za LF</li>
+            </ul>
+            <h3 id="Bluetooth">Bluetooth</h3>
+            <p><small>Glej tudi <a
+            href="https://wiki.debian.org/BluetoothUser">Debian –
+            BluetoothUser</a>.</small></p>
+            <ul>
+            <li><code>sudo apt install bluez bluetooth</code></li>
+            <li><code>sudo systemctl enable --now bluetooth</code> – če
+            hočeš, da se zažene ob zagonu</li>
+            <li><code>systemctl start bluetooth.service</code> – zagon
+            storitve Bluetooth</li>
+            <li><code>systemctl status bluetooth</code> – preverjanje
+            stanja (npr. ali teče)</li>
+            <li><code>hciconfig -a</code> ali
+            <code>bluetoothctl show</code> – preveri, da <i>kernel</i>
+            zaznava tvoj vmesnik za Bluetooth</li>
+            <li><code>bluetoothctl</code>
+            <ul>
+            <li><code>power on</code>/<code>power off</code></li>
+            <li><code>devices</code> – seznam že povezanih naprav</li>
+            <li><code>scan on</code> – poišči novo napravo</li>
+            <li><code>pair naslov_MAC</code> – seznani računalnik z novo
+            napravo, naslov MAC je dvanajstmestni niz številk in črk z
+            dvopičji (napišeš lahko le prvih nekaj znakov in
+            samodopolniš s tipko <kbd>Tab</kbd>)</li>
+            <li><code>info naslov_MAC</code> – podatki o zunanji
+            napravi</li>
+            <li><code>connect naslov_MAC</code> – poveži se z zunanjo
+            napravo</li>
+            <li><code>trust naslov_MAC</code> – če se z napravo uspešno
+            povežeš, ji lahko takole zaupaš, oz. dodaš na seznam
+            zaupanja vrednih naprav</li>
+            <li><code>agent on</code></li>
+            <li><code>default-agent</code></li>
+            </ul></li>
+            <li><code>sudo apt install pulseaudio-module-bluetooth</code>
+            – za podporo zvoka, oz. povezovanje Bluetootha z
+            PulseAudio</li>
+            </ul>
+            <p>Odpravljanje težav (npr. neuspešen <code>power on</code>
+            v bluetoothctl):</p>
+            <ul>
+            <li><code>rfkill list</code> ali
+            <code>sudo /usr/sbin/rfkill list</code> (rfkill lahko
+            namestiš z <code>sudo   apt install rfkill</code>)
+            <ul>
+            <li><code>sudo unblock bluetooth</code> ali
+            <code>sudo /usr/sbin/rfkill unblock bluetooth</code></li>
+            </ul></li>
+            <li><code>pactl list short modules | grep bluetooth</code> –
+            če ukaz ne vrne ničesar, podpora Bluetooth v PulseAudio še
+            ni aktivirana
+            <ul>
+            <li><code>pactl load-module module-bluetooth-discover</code>
+            – naloži modul; če vrne številko, je modul uspešno
+            naložen</li>
+            </ul></li>
             </ul>
             <hr />
             <h2 id="Se_za_narediti">Še za narediti</h2>

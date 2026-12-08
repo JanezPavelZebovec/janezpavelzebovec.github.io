@@ -1,8 +1,8 @@
 ---
 title: Umovanje
-date: 2026-12-03
-description:
-keywords: razmišljanje
+date: 2026-12-07
+description: Krajša razmišljanja na razne politične, ideološke in druge teme
+keywords: politika, razmišljanje, ideologije,
 ---
 
 # Umovanje
@@ -13,7 +13,9 @@ upam, da mi uspe stran kaj poglobiti – gre bolj za zbirko *citatov*, misli,
 desjtev, ipd.
 <br>Na tej strani je navedenih nekaj sklicev, vendar niso vsi sklici taki, s
 katerimi bi se strinjal, namenjeni so namreč predstavitvi določene miselnosti,
-oz. vrst izjav.)</small>
+oz. vrst izjav. Če pod *citatom* ni naveden *avtor* ali vir, gre praviloma za
+povzetek/zgled neke miselnosti, ki je predstavljen v obliki *citata* zgolj zato,
+da se jasno loči od mojih izjav.)</small>
 
 ## Oblast in gospodarstvo
 
@@ -130,11 +132,69 @@ odloča, je Bog človeku dal vest. Brez nje ne bi mogli vedeti, kaj sploh želi
 Bog, da bi se ravnali po njegovi volji, če bi tako hoteli, oz. proti njegovi
 volji, če bi tako hoteli. Brez vesti bi bila svobodna volja precej nesmiselna.
 
-## Propad kulture, vrednot
+## Sveženj zakonov za razvoj Slovenije
 
-> I'm very proud that people can urinate against a church.
+[Besedilo zakona na strani Državnega zbora](https://imss.dz-rs.si/IMiS/ImisAdmin.nsf/ImisnetAgent?OpenAgent&2&DZ-MSS-01/e94cd6ab6f6148006a132ca811cfdd4d9a36da86719b3f46990974f28cdd3cf8)
+
+Ustava o razpisovanju zakonodajnih referendumov o zakonih pravi sledeče:
+
+> Referenduma ni dopustno razpisati: /.../ o zakonih o davkih, carinah in drugih
+> obveznih dajatvah ter o zakonu, ki se sprejema za izvrševanje državnega
+> proračuna /.../
 >
-<cite>Bruseljski mestni svetnik Frederik Ceulemans</cite>
+<cite>[90. člen Ustave Republike Slovenije (zakonodajni referendum)](https://zakonodaja.com/ustava/urs/90-clen-zakonodajni-referendum)</cite>
+
+Po tem bi lahko sklepali, da je bil referendum neustaven, vendar pa se je
+*referendum* nanašal na celoten sveženj zakonov (ki se obnaša kot en sam zakon),
+ki je vključeval tudi zakone, oz. člene, ki niso bili o davkih. O
+členih, ki niso o davkih (seveda so še dodatni pogoji), pa ima ljudstvo
+pravico do *referenduma*, kjer te zakone/člene zavrne, s čimer pa zavrne celoten
+sveženj. In ker ti členi (ki niso bili o davkih) niso bili zanemarljivi, je
+ustavno sodišče razpis tega *referenduma* dovolilo.
+
+Referendum pa kljub vsemu ne bo imel vpliva na zakone o davkih, saj zanje ne
+velja običajna enoletna prepoved ponovnega sprejemanja. To pomeni, da lahko
+Državni zbor te zakone kadarkoli ponovno vloži in sprejme v ločenem zakonu.
+Torej se je *referendum* nanašal zgolj na sledeče zakone:
+
+- Zakon o delovnih razmerjih: uvajanje možnosti, da delodajalec delavcu odpove
+  pogodbo o zaposlitvi, ko izpolni pogoje za starostno pokojnino
+- Zakon o zdravstveni dejavnosti, Zakon o zdravstvenem varstvu in zdravstvenem
+  zavarovanju, Zakon o dodatnih interventnih ukrepih na področju zdravstva:
+  odpravljanje prepovedi dela javnih zdravstvenih delavcev pri zasebnikih (do 8
+  ur tedensko) in ponovno dovoljevanje sklepanja podjemnih pogodb med javnimi
+  zavodi in zasebniki
+- Zakon o pokojninskem in invalidskem zavarovanju: ukinjanje delne pokojnine za
+  upokojence, ki nadaljujejo z delom – zdaj bi prejel 100 % pokojnino
+- Zakon o dolgotrajni oskrbi – odprava obveznega plačevanja prispevka za
+  dolgotrajno oskrbo za upokojence ter osebe z dopolnilno dejavnostjo
+- Zakon o gostinstvu
+
+### Razvojna kapica
+
+Gibanje Svoboda je z nasprotovanjem razvojni kapici neposredno prelomila svojo
+zavezo, da si bodo zanjo prizadevali, kot piše v njihovem *političnem programu*:
+
+> **Razvojna kapica in privabljanje talentov**: Uvedli bomo razvojno kapico na
+> socialne prispevke, s ciljem večje konkurenčnosti delovnih mest, ki ustvarjajo
+> najvišjo dodano vrednost. Razvojna kapica bo postopna oz. gradualna, odstotek
+> socialnih prispevkov se bo postopno zniževal nad določenimi nivoji bruto
+> plače. Uvedli bomo poseben davčni režim za tuje strokovnjake v deficitarnih
+> poklicih, kot smo to storili za vračanje slovenskih državljanov v domovino.
+>
+<cite>
+    [*program* stranke Svoboda](https://gibanjesvoboda.si/wp-content/uploads/2026/03/Svoboda-Delo-se-ni-koncano.pdf)
+    ([arhivirano](https://web.archive.org/web/20261208104515/https://gibanjesvoboda.si/wp-content/uploads/2026/03/Svoboda-Delo-se-ni-koncano.pdf)))
+</cite>
+
+Na svoji spletni strani pa Svoboda pravi:
+
+> Vlada nas skuša prepričati, da je kapica nujna za zadrževanje najboljših
+> strokovnjakov in vodstvenih kadrov ter za zmanjšanje stroškov podjetij. Četudi
+> podatki SURS-a kažejo, da se selitev državljanov Slovenije v tujino zmanjšuje,
+> medtem ko se število državljanov, ki se vračajo nazaj v domovino, povečuje. 
+>
+<cite>[Svoboda: Svoboda ima drugačno vizijo razvoja – in alternativo interventnemu zakonu, ki koristi vsem (<time datetime="2026-11-06">6. 11. 2026</time>)](https://gibanjesvoboda.si/svoboda/svoboda-ima-drugacno-vizijo-razvoja-in-alternativo-interventnemu-zakonu-ki-koristi-vsem/)</cite>
 
 ## Ločitev cerkve in države
 
@@ -153,6 +213,12 @@ Kar ta ločitev zares pomeni, je, da Cerkev ne sme biti del oblasti, državni
 organ. Država ne sme sprejemati zakonov zgolj na verski osnovi. Še vedno pa
 velja verska svoboda in svoboda izražanja. Pravzaprav tudi ta ločitev
 zagotavlja versko svobodo za vse vernike, ki niso del Cerkve.
+
+## Propad kulture, vrednot
+
+> I'm very proud that people can urinate against a church.
+>
+<cite>Bruseljski mestni svetnik Frederik Ceulemans</cite>
 
 ## Leva gibanja
 
@@ -319,6 +385,17 @@ moški. Kar se namreč smatra za *toksično* moškost, ni moškost.
 > proces ustvarjanja draga ter vzpostavljanje razumevanja LGBTIQ+ skupnosti.
 >
 <cite>[Ivan Kovač](https://mladizmaji.si/aktualno/kaj-ljubljani-prinasa-5-generacija-idejalistk-in-idejalistov-iz-mestnega-inkubatorja/)
+
+> **Ženske na vodilnih mestih**: Spodbujali bomo mehanizme za uravnoteženo zastopanost spolov
+> v organih odločanja. Država mora predstavljati biti zgled.
+>
+> /.../
+>
+> **Odprava stereotipov**: Že v vrtcih in šolah bomo s posodobljenimi učnimi načrti spodbujali dekleta
+> za poklice prihodnosti (po zgledu STEM – znanost, tehnologija, inženirstvo, matematika) in fante
+> za poklice v oskrbi in izobraževanju.
+>
+<cite>[program Gibanja Svoboda](https://gibanjesvoboda.si/wp-content/uploads/2026/03/Svoboda-Delo-se-ni-koncano.pdf)</cite>
 
 ## Ljubezen
 
@@ -605,6 +682,80 @@ pravni zavezanosti.
 >
 <cite>[Domovina – Kolaboracija in propaganda (15. del): Slovenski protikomunisti in kolaboracija 5: domobranska prisega](https://www.domovina.je/kolaboracija-in-propaganda-15-del-slovenski-protikomunisti-in-kolaboracija-5-domobranska-prisega)</cite>
 
+## Izrael
+
+Dejstvo je, da je vojna v Izraelu/Palestini že v osnovi grda, kot vsaka vojna,
+ta pa ima še posebno veliko *civilnih* žrtev. Ogromno ljudi obtožuje Izrael
+*genocida*, torej pobijanja arabskih Palestincev z namenom njihovega uničenja.
+Če to res drži, je predmet razprave. Med drugim svojo sodbo utemeljujejo na
+ogromnem številu *civilnih* arabskopalestinskih žrtev in na veliki razliki med
+žrtvami na izraelski in na arabskopalestinski strani, češ da gre za povsem
+neenako, enostransko vojno, katere gonilo je Izrael. Ampak dejstvo je tudi to,
+da se Hamas, izvoljeni voditelj Palestinske "države", s svojo vojsko skriva za
+svojim *civilnim* prebivalstvom. Boj proti Hamasu, začetniku te vojne, je brez
+*civilnih* žrtev torej močno otežen.
+
+Mednarodno sodišče (še?) izraelske vojne proti Palestini še ni označilo za
+*genocid*, saj da za to (še?) ni potrebnih dokazov.
+
+Poleg tega je vredno omeniti, da v državi Izrael živi tudi veliko Arabcev, od
+katerih jih je kar nekaj  prebežalo iz "države" Palestina zaradi preganjanj
+zaradi spolne usmerjenosti, odvrnitve od islama ipd. V Izraelu je namreč
+dovoljena t. i. *parada ponosa*, ter so ljudje istospolnih in drugih nagnenj,
+spolnih samoopredelitev zakonsko zaščiteni; medtem pa so v muslimanskih državah
+kot je tudi Palestina, te skupine ljudi v imenu islama preganjane. Muslimanski
+Arabci so v Izraelu tudi v politiki. Hamas odkrito zagovarja uničenje Izraela,
+Palestino „od morja do zahodnega brega", torej čisti *genocid* nad Izraelskim
+narodom. To pomeni, da je v primerjavi s Palestino Izrael v vseh (obravnavanih)
+ozirih veliko bolj strpna, *liberalna* država. Seveda bi lahko to v resnici
+držalo le na papirju, a mislim, da je višja stopnja *liberalnosti* potrjena tudi
+v *praksi*.
+
+## *Genocid* nad nigerijskimi kristijani
+
+V Nigeriji poteka *genocid* nad kristijani. Preganjanje kristijanov Nigeriji je
+trenutno eno najhujših oblik verske nestrpnosti na svetu. Njegov glavni vršitelj
+je Boko Haram, ki si prizadeva ustvariti islamsko državo v severni Nigeriji.
+Versko nasilje v Nigeriji sicer sega vsaj do leta 1953.
+
+V Nigeriji je po ocenah približno 53 % muslimanov in 46 odstotkov kristijanov
+(10 % katoličanov in 36 % protestantov), ter okoli 0.6 % drugih verstev
+(pripadniki poganskih afriških verovanj in brezbožniki/*ateisti*). Večina
+muslimanov živi v severni Nigeriji, kjer je v 12-ih zveznih državah (od 36-ih,
+ki jih ima Nigerija) uzakonjeno šeriatsko pravo (kar pomeni, da so kristijani le
+drugorazredni prebivalci, podvrženi strogim islamskim zakonom, člani drugih
+verstev – vkolikor tam sploh še obstajajo – pa so smatrami še za manj). V
+severnih mestnih središčih je kar 95 % prebivalstva muslimanskega. Kristjani
+poseljujejo večinoma jug, veliko pa jih je tudi poljedelcev v t. i. Srednjem
+pasu Nigerije, kjer tudi prihaja do najpogostejših napadov na kristjane.
+
+Kristjani so izpostavljeni sistematičnim napadom, umorom, ugrabitvam in
+uničevanju cerkva. V obdobju 2019–2023 je bilo zaradi vere ubitih skoraj 17.000
+kristijanov, v prvih sedmih mesecih 2025 pa več kot 7.000. Skupno je bilo v
+zadnjih 14-ih letih ubitih 52.250 kristijanov.
+
+Ugrabljajo predvsem dekleta in ženske, s katerimi se ugrabitelji potem prisilno
+poročajo ali pa jih za poroko prodajo drugim muslimanom, pri tem pa seveda tudi
+prisilno islamizirajo.
+
+Od leta 2009 je bilo v Nigeriji uničenih 20.000 cerkva.
+
+Po grobih ocenah število razseljenih (skoraj vsi so kristijani) v zadnjih
+petnajstih letih znaša od 3 do 20 milijonov.
+
+Letos (2026) se je začelo nasilje nad kristjani še stopnjevati in pomikati še
+bolj proti jugu.
+
+*Mediji*, z izjemo tistih bolj desnih, in levaki *genocid* v Nigeriji bolj ali
+manj *ignorirajo*, čeprav gre za povsem primerljivo število *civilnih* žrtev kot
+v izraelsko-palestinski vojni in čisti *genocid*, medtem ko gre v Izraelu (po
+dosedanjih dokazih) bolj za *kompleksen* vojaški spopad z ogromno civilnimi
+žrtvami.
+
+Desni predstavniki ljudstva so v Evropski uniji v zadnjem času končno uspeli
+doseči uradno priznanje obstoja t. i. *kristijanofobije*, kar je pomemben korak
+k nadaljnim ukrepom zoper nasilje v Nigeriji.
+
 ## Priseljevanje
 
 Država, ki hoče ostati pravna država, ne sme dopuščati kršenja zakonov.
@@ -625,6 +776,24 @@ ali sovraštvo do drugih narodov.
 > pridržanje – dejansko koncentracijska taborišča \ ... \
 >
 <cite>[Rdeča pesa](https://www.facebook.com/share/1FRogt3s1x/) (Facebook)</cite>
+
+Gibanje Svoboda v svojem *programu* podpira vračanje (*remigracijo*) nezakonitih
+priseljencev:
+
+> **Novi pakt o migracijah**: Dosledno bomo izvajali novi evropski Pakt o
+> migracijah in azilu. Zavzemamo se za strožje preverjanje na zunanjih mejah
+> /../.
+>
+> **Hitri postopki in vračanje**: Racionalizirali bomo azilne postopke. /../
+> Tiste, ki zlorabljajo sistem, ne izpolnjujejo pogojev ali na naših tleh
+> storijo kaznivo dejanje, bomo vračali v izvorne ali varne tretje države.
+>
+> **Aktivne integracijske politike**: Od ljudi, ki bodo v Sloveniji ostali,
+> pričakujemo, da se bodo integrirali in aktivno vključili v našo družbo. Del
+> tega je tudi razumevanje slovenskega jezika in spoštovanje naših zakonov,
+> vrednot in načina življenja.
+>
+<cite>[program Gibanja Svobode](https://gibanjesvoboda.si/wp-content/uploads/2026/03/Svoboda-Delo-se-ni-koncano.pdf)</cite>
 
 ## Islam
 
@@ -827,7 +996,7 @@ ni mogoče (zaenkrat se mi zdi, da se še ne ve).
 
 ---
 
-## Zunanje povezave
+## Zunanje povezave in viri
 
 - [Luke Smith: On the "Hate Speech"
   Psy-op](https://lukesmith.xyz/articles/hate-speech/)
@@ -849,6 +1018,11 @@ Islam:
 - [WikiIslam: Child Marriage in the Qur'an](https://wikiislam.net/wiki/Child_Marriage_in_the_Qur'an)
 - [No Cousins Left: The Qur’an Testifies that the Bible is the Word of God](https://nocousinsleft.com/2020/10/04/the-quran-testifies-that-the-bible-is-the-word-of-god/)
 
+Izrael:
+
+- [United Nations Office for the Coordination of Humanitarian Affairs: Snapshots](https://www.ochaopt.org/publications/snapshots) –
+  prikazi stanja, števila žrtev ipd. do določenih datumov
+
 Narodnoosvobodilni boj:
 
 - [Inštitut za novejšo zgodovino – Janez Peršič: Domobranska prisega dne 20. aprila 1944](https://ojs.inz.si/pnz/article/download/3558/3895/8886)
@@ -860,6 +1034,8 @@ Prebujenski članki:
   debunked](https://www.bbc.com/news/science-environment-51914782)
 - [BBC – Adam Rutherford: 'Biological reality': What genetics has taught us about
   race](https://www.bbc.com/future/article/20250417-biological-reality-what-genetics-has-taught-us-about-race)
+- [Dnevnik – Trikrat zabodel soprogo: pred umorom je svoje težave zaupal duhovniku](https://www.dnevnik.si/novice/kronika/pred-umorom-je-svoje-tezave-zaupal-duhovniku-2845886/),
+  [A](https://web.archive.org/web/20261207135059/https://www.dnevnik.si/novice/kronika/pred-umorom-je-svoje-tezave-zaupal-duhovniku-2845886/)
 
 Raziskave v podporo levici:
 

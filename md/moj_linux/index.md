@@ -1,6 +1,6 @@
 ---
 title: Vodič skozi namestitev Linuxa
-date: 2026-11-29
+date: 2026-12-08
 description: Namestitev Linux Debiana, kot ga uporabljam jaz sam
 keywords: Linux, namestitev operacijskega sistema
 author: Janez Pavel Žebovec
@@ -47,13 +47,21 @@ Sicer pa je tu seznam najnovejših datotek, ki so na tem spletišču:
         - [mimeapps.list](moj_linux/home/janezpavel/.config/mimeapps.list)
     - .local/bin/
         - [johm](/moj_linux/home/janezpavel/.local/bin/johm)
-        - [namesti-usb](/moj_linux/home/janezpavel/.local/bin/namesti-usb)
-        - [posnetki](/moj_linux/home/janezpavel/.local/bin/posnetki)
-        - [raba](/moj_linux/home/janezpavel/.local/bin/raba)
-        - [raba-izbira](/moj_linux/home/janezpavel/.local/bin/raba-izbira)
-        - [raba-statistika](/moj_linux/home/janezpavel/.local/bin/raba-statistika)
+        - [modrozob](/moj_linux/home/janezpavel/.local/bin/modrozob) –
+          upravljanje z Bluetoothom (DMenu)
+        - [namesti-usb](/moj_linux/home/janezpavel/.local/bin/namesti-usb) –
+          nameščanje ključka (DMenu)
+        - [posnetki](/moj_linux/home/janezpavel/.local/bin/posnetki) –
+          ustvarjanje posnetkov zaslona (DMenu)
+        - [raba](/moj_linux/home/janezpavel/.local/bin/raba) – ročno beleženje
+          uporabe računalnika
+        - [raba-izbira](/moj_linux/home/janezpavel/.local/bin/raba-izbira) –
+          izbira rabe računalnika za beleženje z **raba** (DMenu)
+        - [raba-statistika](/moj_linux/home/janezpavel/.local/bin/raba-statistika) –
+          ustvarjanje statistike uporabe računalnik
         - [status-bar](/moj_linux/home/janezpavel/.local/bin/status-bar)
-        - [ugasni](/moj_linux/home/janezpavel/.local/bin/ugasni)
+        - [ugasni](/moj_linux/home/janezpavel/.local/bin/ugasni) – ugašanje,
+          pošiljanje v spanje, ponovno zaganje računalnika (DMenu)
     - viri/
         - [dwm/config.h](/moj_linux/home/janezpavel/viri/dwm/config.h)
         - slock/
@@ -895,6 +903,41 @@ V [**~/viri/dwm/config.h**](/moj_linux/home/janezpavel/viri/dwm/config.h):
 
 - `mkdir -p ~/.config/lf/` – ustvari *mapo* za nastavitveno datoteko
 - `touch ~/.config/lf/lfrc` – ustvari nastavitveno datoteko [**lfrc**](/moj_linux/home/janezpavel/.config/lf/lfrc) za LF
+
+### Bluetooth
+
+<small>Glej tudi [Debian – BluetoothUser](https://wiki.debian.org/BluetoothUser).</small>
+
+- `sudo apt install bluez bluetooth`
+- `sudo systemctl enable --now bluetooth` – če hočeš, da se zažene ob zagonu
+- `systemctl start bluetooth.service` – zagon storitve Bluetooth
+- `systemctl status bluetooth` – preverjanje stanja (npr. ali teče)
+- `hciconfig -a` ali `bluetoothctl show` – preveri, da *kernel* zaznava tvoj vmesnik za Bluetooth
+- `bluetoothctl`
+    - `power on`/`power off`
+    - `devices` – seznam že povezanih naprav
+    - `scan on` – poišči novo napravo
+    - `pair naslov_MAC` – seznani računalnik z novo napravo, naslov MAC je
+      dvanajstmestni niz številk in črk z dvopičji (napišeš lahko le prvih nekaj
+      znakov in samodopolniš s tipko <kbd>Tab</kbd>)
+    - `info naslov_MAC` – podatki o zunanji napravi
+    - `connect naslov_MAC` – poveži se z zunanjo napravo
+    - `trust naslov_MAC` – če se z napravo uspešno povežeš, ji lahko takole
+      zaupaš, oz. dodaš na seznam zaupanja vrednih naprav
+    - `agent on`
+    - `default-agent`
+- `sudo apt install pulseaudio-module-bluetooth` – za podporo zvoka, oz.
+  povezovanje Bluetootha z PulseAudio
+
+Odpravljanje težav (npr. neuspešen `power on` v bluetoothctl):
+
+- `rfkill list` ali `sudo /usr/sbin/rfkill list` (rfkill lahko namestiš z `sudo
+  apt install rfkill`)
+    - `sudo unblock bluetooth` ali `sudo /usr/sbin/rfkill unblock bluetooth`
+- `pactl list short modules | grep bluetooth` – če ukaz ne vrne ničesar, podpora
+  Bluetooth v PulseAudio še ni aktivirana
+    - `pactl load-module module-bluetooth-discover` – naloži modul; če vrne
+      številko, je modul uspešno naložen
 
 ---
 
