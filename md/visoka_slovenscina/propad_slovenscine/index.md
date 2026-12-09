@@ -65,6 +65,3 @@ author: Janez Pavel Žebovec
 ![Coming soon / Pride kmalu (avtor: SK, 2026-06-06)](pride_kmalu-zajbron.png)
 
 ![(T2: Življenje je najs / ekstra najs / ful najs](zivljenje_je_najs-t2.jpg)
-
-Pogovor dveh žensk na avtobusu v mešanici angleščine in slovenščine:
-<audio controls><source src="pogovor_v_slo_ang_na_busu.m4a" type="audiom4a"></audio>
