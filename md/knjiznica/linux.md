@@ -1,6 +1,6 @@
 ---
 title: Linux
-date: 2026-12-01
+date: 2026-12-09
 description: Priročnik za uporabo Linuxa, posebno skozi terminal
 keywords: Linux, terminal, operacijski sistem
 author: Janez Pavel Žebovec
@@ -463,6 +463,14 @@ Povezava SSH z oddaljenim strežnikom:
   gesel
     - `pass insert -m pot/do/ime_gesla` – dodaj geslo in druge vrednosti (npr. up.
       ime, URL); `-m` = `--multiline`
+
+      Primer vnosa v *standardni* obliki:
+
+      ```
+      moJEzapLEteNogeslo
+      url: spletisce.com
+      user: JanezNovak
+      ```
 - `pass show pot/do/ime_gesla` – izpiše shranjeno geslo
     - `pass show -c pot/do/ime_gesla` – kopira shranjeno geslo v odložišče, kjer
       se po 45 sekundah samodejno izbriše

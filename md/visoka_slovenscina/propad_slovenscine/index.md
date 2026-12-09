@@ -1,6 +1,6 @@
 ---
 title: Propad slovenščine
-date: 2026-12-03
+date: 2026-12-09
 description: Primeri propada slovenščine
 keywords: slovenščina
 author: Janez Pavel Žebovec
@@ -37,7 +37,7 @@ author: Janez Pavel Žebovec
 
 ![Nikalni rodilnik v sporočilu Študentskega servisa: „*Kaj NE BO na voljo?*“ (2026-05-05)](studentski_servis-2026-05-05.png)
 
-**Razprave FMF, 1. letnik (2026-06-06)**:
+**Neke razprave (2026-06-06)**:
 
 > ne rabi vsak jezik met popolnama unikatnih besed [B]
 
