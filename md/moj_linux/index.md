@@ -938,6 +938,13 @@ Odpravljanje težav (npr. neuspešen `power on` v bluetoothctl):
   Bluetooth v PulseAudio še ni aktivirana
     - `pactl load-module module-bluetooth-discover` – naloži modul; če vrne
       številko, je modul uspešno naložen
+- `systemctl --user status pulseaudio.service pulseaudio.socket` – preveri, če
+  pulseaudio teče
+    - `systemctl --user stop pulseaudio.socket pulseaudio.service`
+  `pkill pulseaudio`
+  `systemctl --user reset-failed pulseaudio.socket pulseaudio.service`
+  `systemctl --user start pulseaudio.socket`
+  - ali `systemctl --user restart pulseaudio.service`
 
 ---
 

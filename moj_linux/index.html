@@ -1520,6 +1520,16 @@ readpw(dpy, &amp;rr, locks, nscreens, hash);</code></pre>
             – naloži modul; če vrne številko, je modul uspešno
             naložen</li>
             </ul></li>
+            <li><code>systemctl --user status pulseaudio.service pulseaudio.socket</code>
+            – preveri, če pulseaudio teče
+            <ul>
+            <li><code>systemctl --user stop pulseaudio.socket pulseaudio.service</code>
+            <code>pkill pulseaudio</code>
+            <code>systemctl --user reset-failed pulseaudio.socket pulseaudio.service</code>
+            <code>systemctl --user start pulseaudio.socket</code></li>
+            <li>ali
+            <code>systemctl --user restart pulseaudio.service</code></li>
+            </ul></li>
             </ul>
             <hr />
             <h2 id="Se_za_narediti">Še za narediti</h2>

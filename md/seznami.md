@@ -379,6 +379,7 @@ Uradni seznam GIS: [Geo Slovenija – Aplikacije](https://geo-slovenija.si/porta
 - [DRAJV zemljevid](https://drajv.triglav.si/zemljevid) – dlančniško orodje zavarovalnice
   Triglav, ki zbira brezimne podatke o prekoračitvah hitrostih, povprečni
   hitrosti, prometnih nesrečah, pospeških, ...
+- [Evidenca trga nepremičnin, javni vpogled](https://etn.eprostor.gov.si/ETN_JV/)
 - [GisKD pregledovalnik](https://geohub.gov.si/ghapp/giskd/) - zemljevid
   kulturne dediščine, arheoloških najdišč
 - [NAP – Nacionalna točka dostopa](https://www.nap.si/) - dostop do prometnih
