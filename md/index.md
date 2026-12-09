@@ -1,6 +1,6 @@
-/---
+---
 title: Janez Pavel Žebovec
-date: 2026-11-29
+date: 2026-12-09
 description: Osebna spletna stran
 keywords: Janez Pavel Žebovec, osebna spletna stran, osebno spletišče
 ---
@@ -42,11 +42,11 @@ vsi moji javni spletni računi – tako družabni, kot tudi *projektni*.
 - [Zemljevid](/zemljevid/) – skupek nekaj prostih zemljevidov, ki so večinoma iz
   podatkov OpenStreetMap, pa tudi GURS-ov zračni posnetek, <small>ter
   prepovedani  G\*\*\*lovi zemljevidi zgolj za primerjavo</small>
-- [Moji seznami](/seznami) – priporočila, predvsem spletne povezave
+- [Moji seznami](/seznami) – seznam zanimivejših spletnih mest/strani, kanalov na YT
 - [Umovanje](/umovanje) – skupek *citatov*, podatkov oz. mojih razmišljanj
   predvsem o trenutnih  *političnih* vprašanjih <small>(stran je še precej v
   nastajanju, *teme* so obravnavano zelo površno in najverjetneje tudi
-  enostransko)</small>
+  enostransko/pristransko)</small>
 - [Klarinet](/klarinet) – načrt klarinet, seznam prijemov in drugo
 - [Knjižnica](/knjiznica/) – zbirka nekaterih znanj/področij mojih zanimanj ali
   izobraževanja, torej zadeve, ki se jih načeloma lahko prebere tudi drugje
@@ -63,13 +63,14 @@ vsi moji javni spletni računi – tako družabni, kot tudi *projektni*.
   (*protokol* [Matrix](https://matrix.org/); moje prednostno omrežje za klepete)
 - [janezpavel](https://discordapp.com/users/789883011084058666)@[discord.com](https://discord.com/)
 
-Sledečih stikov ne uporabljam, čeprav obstajajo:
+Sledečih stikov trenutno ne uporabljam, vendar obstajajo:
 
 - [janezpavel.zebovec](xmpp:janezpavel.zebovec@xmpp.is)@[xmpp.is](https://xmpp.is/) (*protokol* [XMPP](https://xmpp.org/))
 - [janezpavelzebovec](https://t.me/janezpavelzebovec)@[telegram.org](telegram.org): 
 - @[signal.org](https://signal.org/)
 
-Družbena omrežja, kjer sem sicer registriram, a jih ne uporabljam (kaj dosti):
+Družbena omrežja, kjer sem sicer registriram, a jih ne uporabljam redno, ali jih
+pa sploh ne uporabljam:
 
 - [janezpavel.zebovec](https://www.facebook.com/janezpavel.zebovec)@[facebook.com](https:/www.facebook.com/)
 - [JanezPavelZ](https://x.com/JanezPavelZ)@[x.com](https://x.com/)
@@ -93,16 +94,17 @@ Družbena omrežja, kjer sem sicer registriram, a jih ne uporabljam (kaj dosti):
       Codeberg
     - [GitLab](https://gitlab.com/JanezPavelZebovec) – še eno *programsko*
       spletišče, ki pa ga ne uporabljam
-- Rodoslovje: popisujem predvsem častivredne korenine svojih prednikov in
-  njihovih potomcev (na tem spletišču glej tudi [Moj rodovnik](./mojrodovnik)).
+- Rodoslovje: popisujem predvsem korenine svojih prednikov in njihovih potomcev
+  (na tem spletišču glej tudi [Moj rodovnik](./mojrodovnik)).
   Trenutno kot osrednje rodoslovno orodje uporabljam
   [Gramps](https://gramps-project.org/)
     - [Geneanet](https://gw.geneanet.org/japaze1_w)
     - [WikiTree](https://www.wikitree.com/wiki/%C5%BDebovec-1) – prosta zbirka
       rodoslovnih podatkov
     - [Geni](https://www.geni.com/people/Janez-Pavel-%C5%BDebovec) – tu sem
-      prvič bolj zares začel ([MyHeritage](https://www.myheritage.com/) raje ne
-      omenjajmo), zdaj pa je tamkajšnje drevo že precej zastarelo
+      prvič bolj zares začel (začetki na
+      [MyHeritage](https://www.myheritage.com/) niso omembe vredni), zdaj pa je
+      tamkajšnje drevo že precej zastarelo
 - [Wikipedija](https://sl.wikipedia.org/wiki/Uporabnik:JanezPavelZebovec) –
   prispevam k člankom, ki se mi zdijo pomembnejši ali zanimivejši
 - Prevodi programov / spletnih strani:
@@ -123,12 +125,17 @@ Družbena omrežja, kjer sem sicer registriram, a jih ne uporabljam (kaj dosti):
     - [Open Library
       (Weblate)](https://translate.archive.org/user/JanezPavelZebovec/) – prevod
       spletnega mesta [Open Library](https://openlibrary.org/)
-- [Open Library](https://openlibrary.org/people/janezpavelzebovec) – tu sem
-  dodal nekaj slovenskih izdaj knjig
+- [Open Library](https://openlibrary.org/people/janezpavelzebovec) – odprti
+  knjižnični katalog, kjer sem tuudi sam dodal že kar nekaj izdaj knjig,
+  predvsem slovenskih
 
 Druga spletna mesta:
 
-- [Soundcloud](https://soundcloud.com/janez-pavel-zebovec) – glasba
+- [Soundcloud](https://soundcloud.com/janez-pavel-zebovec) – glasba (nekdaj
+  glavna zadeva za posušanje, a sem sčasoma ugotovil, da je za preveč dobre
+  glasbe dostop onemogočen, tako da sem prešel na sledečo zadevo)
+- [YouTube Music](https://music.youtube.com/@janezpavelzebovec) – trenutno
+  glavna zadeva za poslušanje glasbe
 
 ---
 
@@ -171,11 +178,12 @@ zato od takrat precej umiril.
 
 ### Smernice spletišča
 
-- čim bolj preprosto, a ne na ceno lepote in zahtevane uporabnosti;
+- čim bolj preprosto, a ne na ceno lepote in uporabnosti;
 - čim manj Javascripta (tj. *animacij*, prehodov, *interaktivnosti*, ...),
   običajna spletna stran mora delovati tudi brez njega – izjema so strani kot je
   [Zvezdoslovna ura](/zvezdoslovna_ura/);
 - zgradba HTML-ja, ki omogoča jasen ogled strani tudi brez CSS-ja, oz. omogoča
-  enostavno prilagajanje na lastni slog;
-- vsebina naj bo dostopna tudi v golem besedilu (za npr. ogled v terminalu) –
-  razdelek *janezpavelzebovec.net/md/*);
+  enostavno prilagajanje na lastni slog, zato je pomembna uporaba *standardnih*
+  oznak, kot so `<nav>`, `<main>`, `<time>`, `<map>`, ...;
+- vsebina naj bo, vkolikor je to mogoče, dostopna tudi v golem besedilu (za npr.
+  dostop preko *terminala*);
